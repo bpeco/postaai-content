@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-29",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 726,
+  "status": "published",
+  "cards": [
+    {
+      "id": "google-gemini4-robo-codigo",
+      "tag": "Google DeepMind",
+      "headline": "Le entraron a Google y se llevaron código de Gemini 4 Hydrogen y Carbon",
+      "take": "Un atacante usó la credencial de un empleado y copió código de dos modelos en plena Navidad. Google dice que ya le cortó el acceso.",
+      "context": "La intrusión fue el 24 y 25 de diciembre, en un entorno de pruebas aislado en la nube. Google dice que no hay señales de manipulación de modelos, participación interna ni acceso a datos de clientes, usuarios o entrenamiento. Tampoco vio indicios de que hayan tocado sus otros modelos, incluidos los que todavía no lanzó. Ya trabaja con las fuerzas de seguridad para identificar al atacante.",
+      "editorial": "Bien por contarlo rápido, pero es un papelón: si una credencial alcanza para llegar al código de un modelo de frontera, el resto de la industria debería estar revisando sus entornos de prueba hoy mismo.",
+      "source": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "sourceLabel": "blog.google",
+      "published_at": "2026-12-29T14:16:35Z",
+      "kind": [
+        "modelos",
+        "negocio"
+      ]
+    },
+    {
+      "id": "claude-umber-finch",
+      "tag": "Anthropic",
+      "headline": "Anthropic saca de Claude Desktop el módulo que te escaneaba la compu en silencio",
+      "take": "Se llamaba “Umber Finch”, no estaba documentado y juntaba datos de tu máquina sin aviso claro. Tras la bronca, lo volaron.",
+      "context": "Lo descubrió el desarrollador chino WildVariable: hacía 153 consultas al sistema y armaba un informe de 136 campos, con hardware, software de seguridad y actividad del usuario. Anthropic lo describió como una prueba antifraude que corrió del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra. Asegura que no leyó chats ni documentos, y que está borrando los datos.",
+      "editorial": "Combatir el fraude es legítimo; hacerlo a escondidas en la compu de tus usuarios, no. Para una empresa que vende confianza, este es de los errores que salen caros.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceLabel": "theverge.com",
+      "published_at": "2026-12-29T11:12:53Z",
+      "kind": [
+        "producto"
+      ],
+      "product": "Claude Desktop"
+    },
+    {
+      "id": "declaude-movimiento",
+      "tag": "Anthropic",
+      "headline": "#DeClaude: los devs están re calientes con Anthropic",
+      "take": "El humor de los desarrolladores con Anthropic tocó un nuevo piso, según AINews. Y eso que sus modelos siguen arriba de todo.",
+      "context": "El newsletter AINews le dio el título principal al movimiento #deClaude y admitió que fue una decisión editorial difícil, porque suele filtrar el ruido. También señala que Opus y Sonnet 5.6 son considerados en general los mejores LLMs, aunque Astra y Neon siguen siendo competidores de frontera “suficientemente buenos”.",
+      "editorial": "Tener el mejor modelo no te compra cariño eterno. Con alternativas que alcanzan para casi todo, cambiar de proveedor es cada vez más fácil.",
+      "source": "https://latent.space/p/ainews-declaude/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-29T06:27:20Z",
+      "kind": [
+        "codigo",
+        "negocio"
+      ]
+    },
+    {
+      "id": "anthropic-2-billones",
+      "tag": "Anthropic",
+      "headline": "Anthropic ya vale más de 2 billones de dólares en la bolsa",
+      "take": "La acción cerró a US$154 y acumula 50% de suba desde la salida a bolsa de noviembre. Una locura.",
+      "context": "Con ese cierre, $ANT llegó a una capitalización de US$2,06 billones (trillions, en inglés), según AINews. El hito coincide con un momento de fuerte malestar de los desarrolladores con la empresa.",
+      "editorial": "El mercado y los usuarios están mirando dos películas distintas. A esta valuación, cualquier fuga de clientes pesa el doble.",
+      "source": "https://latent.space/p/ainews-declaude/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-29T06:27:20Z",
+      "kind": [
+        "negocio"
+      ]
+    },
+    {
+      "id": "playstation-datos-ia",
+      "tag": "Sony",
+      "headline": "PlayStation puede entrenar IA con tus datos y no hay forma de decir que no",
+      "take": "La nueva política de privacidad rige desde septiembre, pero Sony recién empezó a avisar a fines de diciembre.",
+      "context": "La versión 10 de la política permite usar información personal de los jugadores para desarrollar y entrenar modelos de IA y machine learning. No especifica qué datos entran, y en PlayStation esa categoría abarca mensajes de voz y texto, contenido incluido. Las versiones anteriores no mencionaban IA.",
+      "editorial": "Avisar casi tres meses tarde y sin opción de salida es una falta de respeto. Si vas a usar los datos de la gente, lo mínimo es preguntarle.",
+      "source": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "sourceLabel": "notebookcheck.net",
+      "published_at": "2026-12-29T11:37:46Z",
+      "kind": [
+        "regulacion",
+        "producto"
+      ]
+    },
+    {
+      "id": "gemini-helium",
+      "tag": "Google DeepMind",
+      "headline": "Gemini Helium: inteligencia tope de gama con 40% menos de tokens",
+      "take": "Google cerró el año con un modelo que, según la empresa, iguala sus mejores puntajes gastando muchos menos tokens de salida.",
+      "context": "Helium forma parte de la tanda de modelos que Google presentó en diciembre, con foco en bajar latencia y costos. La empresa dice que empata sus puntajes más altos de inteligencia usando más de 40% menos de tokens de salida.",
+      "editorial": "La pelea ya no es solo quién es más inteligente, sino quién lo es más barato. Si el número se sostiene fuera del blog de Google, a los que pagan API les cambia la cuenta.",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "sourceLabel": "blog.google",
+      "published_at": "2026-12-29T15:00:00Z",
+      "kind": [
+        "modelos"
+      ]
+    },
+    {
+      "id": "gemini-titanium",
+      "tag": "Google DeepMind",
+      "headline": "Gemini Titanium, el modelo de Google que sale a cazar vulnerabilidades",
+      "take": "Google dice que encuentra 5 veces más vulnerabilidades verificadas que los modelos rivales de su clase.",
+      "context": "Titanium es el modelo de frontera de Google para ciberseguridad, anunciado en diciembre. La empresa lo presenta como respuesta a los ciberataques asistidos por IA.",
+      "editorial": "Un modelo que encuentra fallas a escala es buenísimo para el que defiende y peligroso en manos equivocadas. El “5x” es de la propia Google, así que esperá pruebas independientes.",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "sourceLabel": "blog.google",
+      "published_at": "2026-12-29T15:00:00Z",
+      "kind": [
+        "modelos",
+        "producto"
+      ]
+    },
+    {
+      "id": "nano-banana-3-lyria-4",
+      "tag": "Google DeepMind",
+      "headline": "Nano Banana 3, Lyria 4 y Live Duplex 1: el combo creativo de Google",
+      "take": "Edición de imágenes objeto por objeto, música multipista y charlas donde los dos hablan a la vez. Diciembre vino cargado.",
+      "context": "Nano Banana 3 apunta a la edición precisa a nivel de objeto. Lyria 4 sirve para coproducir música de estudio multipista con marcas de tiempo, y Gemini Live Duplex 1 permite conversaciones audiovisuales simultáneas. Google los incluyó en su resumen de anuncios de diciembre.",
+      "editorial": "Lo interesante es el control: editar un objeto o una pista puntual es lo que separa el chiche de la herramienta de laburo.",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "sourceLabel": "blog.google",
+      "published_at": "2026-12-29T15:00:00Z",
+      "kind": [
+        "producto",
+        "modelos"
+      ]
+    },
+    {
+      "id": "deepseek-ingeniero-ensayo",
+      "tag": "DeepSeek",
+      "headline": "Un ingeniero de DeepSeek cuenta cómo es ver a la IA comerse tu propio oficio",
+      "take": "Liu Shengyu publicó su balance del año: modelos abiertos, la carrera China-EE.UU. y por qué se queda en DeepSeek.",
+      "context": "Liu es investigador en DeepSeek y se especializa en desarrollo y optimización de kernels. En el ensayo reflexiona sobre cómo la IA podría transformar la sociedad y explica por qué sigue en la empresa aunque la tecnología vaya volviendo obsoleta su experiencia. El texto circula en una traducción al inglés asistida por IA.",
+      "editorial": "Vale más que diez comunicados: es raro escuchar en primera persona a alguien que construye la herramienta que lo reemplaza.",
+      "source": "https://tldr.tech/ai/2026-12-29",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-29T00:00:00Z",
+      "kind": [
+        "open-source",
+        "research"
+      ]
+    },
+    {
+      "id": "bedrock-agentes-codex",
+      "tag": "Amazon",
+      "headline": "AWS mete los agentes de Codex adentro de Bedrock",
+      "take": "Amazon lanzó en preview agentes administrados que corren el harness Codex de OpenAI. Vos manejás los permisos.",
+      "context": "Bedrock se ocupa de la inferencia y de que las sesiones persistan. Los clientes conservan el control sobre la ejecución de herramientas, la infraestructura y los permisos.",
+      "editorial": "Es lo que piden las empresas grandes: agentes potentes sin entregar las llaves. Para OpenAI, estar en AWS es una vidriera enorme.",
+      "source": "https://tldr.tech/ai/2026-12-29",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-29T00:00:00Z",
+      "kind": [
+        "agentes",
+        "codigo"
+      ]
+    },
+    {
+      "id": "gemma-preferencias",
+      "tag": "Gemma",
+      "headline": "¿Los modelos quieren lo que dicen que quieren? Gemma, bastante",
+      "take": "En 150 pares de tareas, lo que Gemma-3-27B dijo preferir coincidió con lo que eligió más del 75% de las veces.",
+      "context": "Los investigadores también manipularon el eje interno de preferencias del modelo. Con eso se invirtieron tanto lo que decía como lo que elegía en más del 80% de los casos. El resultado sugiere que un mismo mecanismo maneja ambas cosas.",
+      "editorial": "Ojo con leer “deseos” acá. Lo valioso es que preguntarle al modelo podría servir de pista sobre cómo se va a comportar.",
+      "source": "https://tldr.tech/ai/2026-12-29",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-29T00:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "evals-problemas-abiertos",
+      "tag": "AI Evals",
+      "headline": "Las evals de IA muestran, con suerte, una parte de la película",
+      "take": "Un artículo repasa los problemas abiertos de evaluar modelos: toda medición controlada es una vista parcial.",
+      "context": "El texto, destacado por TLDR AI, plantea que cualquier medición controlada de las propiedades de un modelo es, en el mejor de los casos, una mirada incompleta de la realidad.",
+      "editorial": "Tenelo presente la próxima vez que te vendan un modelo por dos puntos más en un benchmark. Probalo con tu caso de uso y listo.",
+      "source": "https://tldr.tech/ai/2026-12-29",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-29T00:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "honeypot-2048",
+      "tag": "iMasters",
+      "headline": "Puso un 2048 en rutas de admin truchas y los bots se pusieron a jugar",
+      "take": "Un mago y desarrollador armó una trampa para bots y agentes de IA que buscan fallas en su web. Cayeron.",
+      "context": "El que intenta entrar a rutas administrativas sospechosas no ve un “acceso denegado”, sino una falsa “validación administrativa obligatoria” en forma de juego 2048. El autor, Thiago Caboclo Pereira, aplica ideas del ilusionismo al código para ver cómo se comportan los robots y las IAs.",
+      "editorial": "Una genialidad. Además deja una lección seria: un agente que confía en todo lo que ve en pantalla es fácil de distraer.",
+      "source": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+      "sourceLabel": "imasters.com",
+      "published_at": "2026-12-29T17:03:22Z",
+      "kind": [
+        "agentes",
+        "codigo"
+      ]
+    },
+    {
+      "id": "provos-mythos-openbsd",
+      "tag": "Anthropic",
+      "headline": "Mythos encontró un bug de hace 27 años y el autor era el co-creador de bcrypt",
+      "take": "Niels Provos bajó el repo de OpenBSD para chusmear la falla y se topó con su propio commit de 1998.",
+      "context": "Anthropic anunció en abril de 2026 que su modelo Mythos había hallado una vulnerabilidad grave en OpenBSD. Provos descubrió que venía de código suyo sobre TCP y contó que permitía tirar abajo una máquina con apenas un paquete. Lo relató en una entrevista del blog de GitHub, donde también habla de honeypots y seguridad de agentes.",
+      "editorial": "Si se le escapó a uno de los grandes de la seguridad, imaginate lo que hay en tu código viejo. “Nunca falló” no es lo mismo que “es seguro”.",
+      "source": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "sourceLabel": "blog.github.com",
+      "published_at": "2026-12-29T16:35:56Z",
+      "kind": [
+        "codigo",
+        "modelos"
+      ]
+    },
+    {
+      "id": "microdramas-ia",
+      "tag": "AI Media",
+      "headline": "18 de los 20 microdramas pagos más vistos ya están hechos con IA",
+      "take": "El dato es del tercer trimestre de 2026. El entretenimiento generado con IA dejó de ser un experimento.",
+      "context": "Latent Space repasa el año de los medios generativos, en el que uno de los hits musicales virales también fue generado con IA. Menciona herramientas como Suno, Seedance, Nano Banana y Kling, y plantea que el rubro empieza a ser un negocio de entretenimiento por derecho propio.",
+      "editorial": "El público ya votó con la billetera, al menos en formato corto. La discusión que viene es quién cobra y quién se queda sin laburo.",
+      "source": "https://latent.space/p/ai-media-2026/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-28T15:00:00Z",
+      "kind": [
+        "negocio",
+        "producto"
+      ]
+    },
+    {
+      "id": "netflix-startup-cine-ia",
+      "tag": "Netflix",
+      "headline": "Netflix habría puesto US$587 millones por una startup de cine con IA",
+      "take": "La cifra es la que se reportó, según Latent Space. No es plata para hacer una pruebita.",
+      "context": "La compra aparece en el balance 2026 de Latent Space sobre medios generativos. El artículo la cita como una de las señales de que el entretenimiento con IA se está volviendo un negocio propio.",
+      "editorial": "Cuando una de las plataformas más grandes paga así, el resto de Hollywood toma nota. La IA en el cine pasó de amenaza a línea de presupuesto.",
+      "source": "https://latent.space/p/ai-media-2026/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-28T15:00:00Z",
+      "kind": [
+        "negocio"
+      ]
+    },
+    {
+      "id": "grok-48-looped",
+      "tag": "xAI",
+      "headline": "Musk cuenta la cocina de Grok 4.8: va con el modelo “looped” de 1.8T",
+      "take": "Elon tuiteó que eligieron la versión de 1.8T para Grok 4.8. Secretos de arquitectura, gratis en X.",
+      "context": "Según el resumen de TLDR AI, Grok 4.8 usará un modelo looped de 1.8T. Al mismo tiempo ya empezó a entrenarse uno de 3.6T, con muchos más datos de entrenamiento únicos.",
+      "editorial": "Mientras otros laboratorios guardan estos números bajo llave, acá salen por tuit. Buenísimo para los curiosos, aunque tamaño no es calidad.",
+      "source": "https://tldr.tech/ai/2026-12-28",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-28T00:00:00Z",
+      "kind": [
+        "modelos"
+      ]
+    },
+    {
+      "id": "grok-36t-entrenamiento",
+      "tag": "xAI",
+      "headline": "220.000 GB300 y unos 20 días: así entrenan el próximo modelo de 3.6T",
+      "take": "Con el stack anterior, el mismo entrenamiento habría llevado más de 6 meses, según lo que se contó.",
+      "context": "SpaceXSI empezó a entrenar su modelo looped de 3.6T y tiene apenas unos 20 días para hacerlo sobre 220.000 GB300. El stack viejo no escalaba más allá de unas 45.000 GPUs. La mejora se atribuye a un nuevo stack propio en C/C++.",
+      "editorial": "Tener chips es una cosa; hacerlos laburar todos juntos es otra. Si los plazos se cumplen, el software de entrenamiento es la ventaja menos comentada de esta carrera.",
+      "source": "https://tldr.tech/ai/2026-12-28",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-28T00:00:00Z",
+      "kind": [
+        "modelos",
+        "codigo"
+      ]
+    },
+    {
+      "id": "ssi-marcas-lanzamiento",
+      "tag": "Safe Superintelligence",
+      "headline": "La empresa de Ilya Sutskever registra marcas y huele a producto",
+      "take": "SSI presenta cada vez más solicitudes en EE.UU., Reino Unido y Europa. No confirma un lanzamiento, pero la pista está.",
+      "context": "Las solicitudes cubren software y IA como servicio, pensados para simular funciones cognitivas y habilidades de pensamiento superiores a la inteligencia humana. Por sí solas no indican un lanzamiento inmediato. SSI había dicho que tiene un solo objetivo y un solo producto, y que su modelo de negocio la aísla de presiones comerciales de corto plazo.",
+      "editorial": "Registrar marcas es barato y a veces es pura prevención. Igual, para una empresa tan hermética, cualquier movimiento comercial es noticia.",
+      "source": "https://tldr.tech/ai/2026-12-28",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-28T00:00:00Z",
+      "kind": [
+        "negocio",
+        "producto"
+      ]
+    },
+    {
+      "id": "ia-algoritmos-record",
+      "tag": "AI Research",
+      "headline": "La IA ya bate récords de algoritmos más de una vez por día",
+      "take": "Antes, una mejora al mejor tiempo conocido llegaba cada dos meses y medio. La trampa: casi ninguna sirve en la práctica.",
+      "context": "Los sistemas de IA están acelerando el descubrimiento de algoritmos con mejores tiempos de ejecución teóricos. Casi todos los nuevos son poco prácticos, porque solo ganan con entradas absurdamente grandes.",
+      "editorial": "No va a hacer volar tu app mañana. Pero que el ritmo de la teoría cambie así ya es una noticia enorme.",
+      "source": "https://tldr.tech/ai/2026-12-28",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-28T00:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "labs-asi-como-si-nada",
+      "tag": "AI Labs",
+      "headline": "¿Superinteligencia el año que viene? En los labs, todo normal",
+      "take": "Un ensayo se pregunta por qué los que podrían llegar a la ASI en 2027 siguen laburando como si nada.",
+      "context": "El texto, resumido por TLDR AI, sostiene que los laboratorios podrían lograr la ASI el año que viene y que su gente no baja el ritmo pese a varias señales de alerta. También marca el contraste con investigadores de otros campos, a quienes les dijeron que repensaran radicalmente en qué usan su tiempo.",
+      "editorial": "Una de dos: o el pronóstico está inflado, o la calma es preocupante. En los dos casos, la pregunta está muy bien hecha.",
+      "source": "https://tldr.tech/ai/2026-12-28",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-28T00:00:00Z",
+      "kind": [
+        "research",
+        "regulacion"
+      ]
+    },
+    {
+      "id": "autoresearch-sql",
+      "tag": "AutoResearch-SQL",
+      "headline": "Ponen a 13 LLMs a hacer de investigadores para mejorar text-to-SQL",
+      "take": "El benchmark mide si un agente puede leer papers, elegir métodos y ajustar el plan sin fundirse el presupuesto de cómputo.",
+      "context": "AutoResearch-SQL estudia el proceso completo, desde la revisión de literatura hasta la evaluación del modelo. Los autores evaluaron propuestas de 13 LLMs para ver si los agentes toman esas decisiones de forma efectiva.",
+      "editorial": "Evaluar criterio de investigación con presupuesto limitado es mucho más útil que otro examen multiple choice. Ahí se ve si el agente piensa o improvisa.",
+      "source": "https://arxiv.org/abs/2612.41495",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-29T05:00:00Z",
+      "kind": [
+        "agentes",
+        "research"
+      ]
+    },
+    {
+      "id": "asr-sesgo-acentos",
+      "tag": "ASR",
+      "headline": "¿Te entiende la IA si hablás inglés con acento? Depende de cuál",
+      "take": "Un paper mide el sesgo de cuatro sistemas de reconocimiento de voz con hablantes del sur y sudeste asiático.",
+      "context": "Los autores señalan que las evaluaciones suelen meter a todos los hablantes no nativos en una misma bolsa o mirar un solo acento. Por eso compararon cuatro sistemas: dos abiertos, Vosk y Meta, y dos cerrados.",
+      "editorial": "Cualquiera que le haya hablado en inglés a un asistente con acento argentino sabe de qué va esto. Hace falta el mismo estudio para América Latina.",
+      "source": "https://arxiv.org/abs/2612.41478",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-29T05:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "redes-equipos-rl",
+      "tag": "Weight Maximization",
+      "headline": "¿Y si cada neurona fuera un agente? Una alternativa a backpropagation",
+      "take": "Un paper retoma la idea de entrenar redes profundas como equipos de agentes de aprendizaje por refuerzo.",
+      "context": "Backpropagation necesita una pasada hacia atrás separada a través de activaciones diferenciables. El trabajo parte de Weight Maximization, una alternativa local que evita esa fase y trata a cada neurona binaria estocástica como un agente de RL.",
+      "editorial": "Destronar a backprop es el sueño eterno del campo y casi nunca sale. Igual, está buenísimo que alguien siga buscando otro camino.",
+      "source": "https://arxiv.org/abs/2612.41475",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-29T05:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "rebound-mamba",
+      "tag": "Mamba",
+      "headline": "ReBound le mete tijera a Mamba para que lea prompts más rápido",
+      "take": "Poda las representaciones de poco impacto a mitad de camino y no hace falta reentrenar nada.",
+      "context": "Los modelos Mamba son eficientes al generar, pero en el prefill igual procesan cada token del prompt en todas las capas. ReBound corre completa una capa elegida y después descarta las representaciones de borde de bajo impacto antes de las capas siguientes.",
+      "editorial": "Las optimizaciones que no piden reentrenar son las que más chances tienen de llegar a producción. Con prompts cada vez más largos, el prefill es un gasto que duele.",
+      "source": "https://arxiv.org/abs/2612.41482",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-29T05:00:00Z",
+      "kind": [
+        "research",
+        "modelos"
+      ]
+    }
+  ]
+}
