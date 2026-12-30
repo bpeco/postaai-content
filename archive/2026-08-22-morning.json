@@ -1,0 +1,153 @@
+{
+  "date": "2026-08-22",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 467,
+  "status": "published",
+  "cards": [
+    {
+      "id": "nvidia-poolside-execuhire",
+      "tag": "Nvidia",
+      "headline": "NVIDIA se lleva a Poolside en un reverse-execuhire de US$12B",
+      "take": "Jensen pasó de inversor a licenciar el Model Factory de Poolside y contratar a 109 de sus empleados de un saque.",
+      "context": "Según Latent Space, NVIDIA cerró un reverse-execuhire de US$12B con Poolside: licencia su Model Factory y contrata a 109 empleados, según ellos la mayoría del equipo técnico. La estructura reparte fundadores que se quedan por ~US$1B y empleados que salen por ~US$6B, con Infraco escalando a un neocloud de 7GW. Menos de un mes atrás Poolside había estado en el pod con Eiso Kant.",
+      "editorial": "El take de Posta: otro acqui-hire disfrazado para esquivar el antitrust. NVIDIA se queda el equipo y la tecnología sin 'comprar' la empresa. El playbook del año.",
+      "source": "https://www.latent.space/p/ainews-poolside-gets-12b-reverse",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-21T05:45:21Z",
+      "kind": ["negocio"]
+    },
+    {
+      "id": "simile-series-b-2b",
+      "tag": "Simile AI",
+      "headline": "Simile AI levanta US$2B para simular humanos a escala",
+      "take": "Series B monstruosa para correr millones de simulaciones de comportamiento humano, con Fei-Fei Li y Karpathy entre los backers.",
+      "context": "Simile AI cerró una Series B de US$2.000 millones liderada por GreenOaks e Index Ventures, con backers como Fei-Fei Li y Andrej Karpathy. Corren decenas de millones de simulaciones para clientes Fortune 100 como CVS, y reportan 85-99% de precisión frente a respuestas humanas. Joon Sung Park lo presenta como la simulación convertida en una nueva ley de escalado.",
+      "editorial": "El take de Posta: US$2B para simular gente es una apuesta grande a que el dato sintético de comportamiento vale oro. Si el 85-99% se sostiene, te cambia el research de mercado.",
+      "source": "https://www.latent.space/p/simile",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-21T23:37:38Z",
+      "kind": ["negocio", "research"]
+    },
+    {
+      "id": "simulacion-nueva-ola",
+      "tag": "Latent Space",
+      "headline": "Simulación: 10% peor, 100x más barata, 10000x más rápida",
+      "take": "Latent Space dice que la simulación se está comiendo el juego: modelos un toque peores pero baratísimos y rapidísimos.",
+      "context": "En una edición de viernes tranquilo, Latent Space toma perspectiva y argumenta que la simulación se está volviendo central en AI: apenas 10% peor en calidad pero 100x más barata y 10000x más rápida. Lo conectan con sus temas de AI for Science, el pivot de Poolside y la cobertura de Z.ai GLM. Es una pieza de tendencia, no un release puntual.",
+      "editorial": "El take de Posta: cuando algo es 100x más barato, ese 10% de calidad que perdés no le importa a casi nadie. Ojo con esta ola.",
+      "source": "https://www.latent.space/p/ainews-10-worse-100x-cheaper-10000x",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-22T07:36:00Z",
+      "kind": ["research", "negocio"]
+    },
+    {
+      "id": "anthropic-project-parka",
+      "tag": "Anthropic",
+      "headline": "Project Parka: Claude se sienta en tus reuniones y reparte tareas",
+      "take": "El feature Mac-first de Anthropic transcribe reuniones con hablantes identificados y arma laburo ejecutable para los agents de Claude.",
+      "context": "Según TLDR, Project Parka de Anthropic es un feature Mac-first que captura audio del sistema y del micrófono, transmite transcripciones con hablante atribuido y crea trabajo ejecutable para los agents de Claude, es decir, convertir una reunión en un prompt de implementación completo. No está claro todavía si Claude arranca acciones solo o si espera la aprobación del usuario.",
+      "editorial": "El take de Posta: la reunión que se auto-convierte en tickets ejecutables está buenísima en teoría. La pregunta filosa es cuánto la dejás actuar sola.",
+      "source": "https://tldr.tech/ai/2026-08-21",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-21T00:00:00Z",
+      "kind": ["producto", "agentes"]
+    },
+    {
+      "id": "slack-code-canales",
+      "tag": "Slack",
+      "headline": "Slack Code: programar en equipo con agents adentro del chat",
+      "take": "Slack suma 'code channels' para que humanos y agents planifiquen, escriban y revisen código sin salir de Slack.",
+      "context": "Slack Code introduce canales de código para desarrollo colaborativo con agents de AI. Integra herramientas de partners como GitHub, Anthropic y Vercel: se puede planificar, escribir y revisar en el mismo lugar, monitorear diffs y ver previews en vivo dentro de Slack, sin saltar entre pestañas.",
+      "editorial": "El take de Posta: Slack quiere ser el lugar donde viven tu equipo y tus agents. Buena jugada, aunque suma otro frente en la guerra por dónde 'vive' el código.",
+      "source": "https://therundownai.beehiiv.com/p/slack-turns-coding-into-a-group-project",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2026-08-21T10:00:00Z",
+      "kind": ["codigo", "agentes"]
+    },
+    {
+      "id": "chatgpt-apple-messages",
+      "tag": "OpenAI",
+      "headline": "ChatGPT ahora se mete con tus Mensajes de Apple en la Mac",
+      "take": "El update deja trabajar sobre conversaciones de la app Messages, iMessage y SMS, desde ChatGPT en Mac.",
+      "context": "Según TLDR, el último update de ChatGPT permite trabajar con conversaciones de la app Messages de Apple en Mac. Funciona con iMessage y SMS. El resumen no especifica qué acciones concretas habilita sobre esos chats.",
+      "editorial": "El take de Posta: OpenAI sigue metiéndose en el sistema operativo. Acceder a tus iMessages es re cómodo y a la vez te pone la vara de privacidad bien arriba.",
+      "source": "https://tldr.tech/ai/2026-08-21",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-21T00:00:00Z",
+      "kind": ["producto"],
+      "product": "ChatGPT"
+    },
+    {
+      "id": "mistral-agentic-search",
+      "tag": "Mistral",
+      "headline": "Mistral presenta Agentic Search",
+      "take": "Mistral suma búsqueda agéntica a su arsenal, según el roundup de TLDR.",
+      "context": "Mistral presentó Agentic Search, su propuesta de búsqueda agéntica. Apareció listada en la edición de TLDR junto a otros lanzamientos del día.",
+      "editorial": "El take de Posta: la búsqueda agéntica es el nuevo campo de batalla y Mistral no se quiere quedar afuera. Habrá que ver qué tan buena es contra Perplexity y compañía.",
+      "source": "https://tldr.tech/ai/2026-08-21",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-21T00:00:00Z",
+      "kind": ["producto", "agentes"]
+    },
+    {
+      "id": "deepmind-15-anios-juegos",
+      "tag": "Google DeepMind",
+      "headline": "De Atari a EVE Online: 15 años de DeepMind y videojuegos",
+      "take": "DeepMind repasa cómo los juegos manejaron sus mayores breakthroughs y ahora se mete a prototipar gameplay con estudios.",
+      "context": "Google DeepMind publicó un repaso de 15 años usando juegos como motor de research, desde la Deep Q-Network que aprendió 49 juegos de Atari desde píxeles crudos (paper de Nature 2015) hasta AlphaGo venciendo a Lee Sedol en 2016. Ahora suman partnerships con desarrolladores, como el que anunciaron con Fenris Creations y el universo de EVE Online, para prototipar nuevas experiencias de juego. Demis Hassabis, cofundador, viene del desarrollo de games.",
+      "editorial": "El take de Posta: los juegos siempre fueron el gimnasio de DeepMind. Que ahora vuelvan a EVE Online muestra que el loop research↔gaming sigue re vivo.",
+      "source": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+      "sourceLabel": "deepmind.google",
+      "published_at": "2026-08-21T11:59:48Z",
+      "kind": ["research"]
+    },
+    {
+      "id": "evolucion-agent-harness",
+      "tag": "Latent Space",
+      "headline": "Por qué los agents empezaron a funcionar posta",
+      "take": "Cerca de Navidad 2025 los agents pasaron de demo a herramienta real. Latent Space intenta explicar el porqué.",
+      "context": "El ensayo sostiene que el salto no fue una sola cosa: fue la confluencia de modelos que cruzaron un umbral de capacidad y de los wrappers, el harness alrededor del modelo, que finalmente maduraron. Repasa cómo evolucionó la interfaz entre modelo y herramientas hasta que los agents empezaron a resolver tareas de verdad.",
+      "editorial": "El take de Posta: coincidimos, el harness es el héroe anónimo. El modelo pone el cerebro, pero sin buen andamiaje no hacía nada.",
+      "source": "https://www.latent.space/p/attention-interface",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-22T07:30:52Z",
+      "kind": ["agentes"]
+    },
+    {
+      "id": "circleback-electron-swift",
+      "tag": "Circleback",
+      "headline": "Circleback tiró su motor de grabación en Electron y lo rehizo en Swift",
+      "take": "El equipo cuenta por qué un render process de Electron es el peor lugar para capturar audio y video en tiempo real.",
+      "context": "Circleback rehizo el motor de grabación de su app de reuniones: de correr en el render process de Electron pasó a nativo, con ScreenCaptureKit en macOS, libobs en Windows y una capa compartida en Swift. Cuentan que un runtime de browser mete pausas de GC y throttling que un motor de captura no tolera. También muestran Atomic, su herramienta interna que convierte cada @Published de Swift en un atom de Jotai en React, sin glue code.",
+      "editorial": "El take de Posta: el patrón se repite, cuando la parte crítica pide tiempo real, Electron no da y hay que bajar a nativo. Buen recordatorio para cualquiera que arranque en web.",
+      "source": "https://circleback.ai/blog/how-we-rebuilt-our-electron-recording-engine-in-swift",
+      "sourceLabel": "circleback.ai",
+      "published_at": "2026-08-21T17:33:26Z",
+      "kind": ["codigo"]
+    },
+    {
+      "id": "wayfinder-skill-pocock",
+      "tag": "Matt Pocock",
+      "headline": "El skill /wayfinder para navegar la 'niebla de guerra' del planning",
+      "take": "Matt Pocock presenta un skill que ayuda a los agents a planificar cuando todavía no ven el mapa completo.",
+      "context": "Latent Space arranca una serie sobre skills con una entrevista a Matt Pocock, autor del proyecto 'AI Skills for Real Engineers' (más de 220.000 estrellas en GitHub y 347.000 subs en YouTube). El skill /wayfinder apunta a la 'fog of war' del planning: ayudar al agent a avanzar cuando todavía no tiene toda la info del problema.",
+      "editorial": "El take de Posta: los skills reutilizables son el próximo paquete que todos vamos a compartir. Que alguien con esa tracción meta ficha marca la tendencia.",
+      "source": "https://www.latent.space/p/wayfinder-skill",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-20T20:59:09Z",
+      "kind": ["codigo", "agentes"]
+    },
+    {
+      "id": "ai-blind-slop-trabajo",
+      "tag": "Cultura AI",
+      "headline": "Me estoy volviendo AI-blind: cuando el texto huele a Claude, el cerebro lo saltea",
+      "take": "Un ensayo que pegó fuerte en HN: documentos con olor a LLM que el cerebro directamente se niega a leer.",
+      "context": "Rafal Cymerys describe cómo cada vez le cuesta más leer documentos con 'traza' de AI: un design doc que parece copy-paste de Claude con su lingo típico, un deck de marketing que mezcla estrategia razonable con gibberish técnico, un requirements doc verboso que suena a razonamiento interno de un LLM. Sostiene que, al menos para el contenido de bajo esfuerzo, reconocer texto generado por AI no es tan difícil. El post explotó en Hacker News, con 392 puntos y casi 400 comentarios.",
+      "editorial": "El take de Posta: el slop de AI en el laburo es real y genera rechazo. Si vas a usar el modelo para escribir, editá, porque el copy-paste crudo te quema la credibilidad.",
+      "source": "https://cymerys.com/w/im-becoming-ai-blind",
+      "sourceLabel": "cymerys.com",
+      "published_at": "2026-08-21T11:48:05Z",
+      "kind": ["negocio"]
+    }
+  ]
+}

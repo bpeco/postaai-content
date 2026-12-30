@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-11",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 568,
+  "status": "published",
+  "cards": [
+    {
+      "id": "standard-bots-200m",
+      "tag": "Standard Bots",
+      "headline": "Standard Bots levanta USD 200M para robots industriales AI-native",
+      "take": "Mientras todos miran a los humanoides, los brazos industriales aburridos son los que están moviendo la aguja posta en 2026.",
+      "context": "Latent Space abrió una serie sobre robótica confiable arrancando con Standard Bots, que se presenta como el mayor fabricante de robots industriales AI-native de Estados Unidos. Según el posteo, la empresa levantó USD 200 millones en una ronda reciente. El artículo contrasta estos robots no-humanoides con los humanoides de Figure y el NEO hogareño de 1X, y banca que lo industrial es lo que más pesa hoy.",
+      "editorial": "La plata grande en robótica no se la están llevando los humanoides de demo viral, sino los brazos industriales que ya facturan en una fábrica. Ahí está el negocio real por ahora.",
+      "source": "https://www.latent.space/p/standard-bots",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-10-10T14:04:11Z",
+      "kind": ["robots", "negocio"]
+    },
+    {
+      "id": "deepmind-alphafold-biologia",
+      "tag": "Google DeepMind",
+      "headline": "Por qué AlphaFold no 'resolvió' el plegamiento de proteínas",
+      "take": "Pushmeet Kohli (DeepMind) y Sal Candido (Biohub) bajan el hype: el breakthrough de AlphaFold fue apenas el arranque, no el final.",
+      "context": "En un panel moderado por Brandon Anderson, Pushmeet Kohli de Google DeepMind y Sal Candido de Biohub discuten por qué el plegamiento de proteínas sigue sin estar del todo resuelto. El eje del debate es que escalar cómputo y datos por sí solo no alcanza para entender la biología, y repiensan qué hace falta para construir una AI que la entienda de verdad.",
+      "editorial": "Viniendo de la misma gente que hizo AlphaFold, admitir que el scaling solo no te salva en biología es un baño de humildad que se agradece en medio de tanta promesa inflada.",
+      "source": "https://www.latent.space/p/biohub-deepmind",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-10-10T00:31:26Z",
+      "kind": ["research"]
+    }
+  ]
+}

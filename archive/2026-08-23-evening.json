@@ -1,0 +1,56 @@
+{
+  "date": "2026-08-23",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 470,
+  "status": "published",
+  "cards": [
+    {
+      "id": "nanogpt-speedrun-frontier",
+      "tag": "Prime Intellect",
+      "headline": "Los coding agents corren una picada para reproducir NanoGPT",
+      "take": "Prime Intellect armó un leaderboard donde los mejores modelos compiten como agentes a ver quién optimiza el entrenamiento de NanoGPT en 24h. Fable 5 va adelante y lejos.",
+      "context": "El NanoGPT Speedrun Frontier mide cuánto 'gap' cierra cada modelo corriendo como agente autónomo (claude-code, codex, prime-agent, kimi-code y otros). Fable 5 lidera con 81.7% del gap cerrado, seguido por Opus 5 (53.6%) y Kimi K3 (52.2%). Cada corrida reporta tokens totales, llamadas y días de cómputo.",
+      "editorial": "El take de Posta: los benchmarks de agentes haciendo research de verdad son mucho más honestos que el enésimo puntaje de trivia. Que un modelo abierto como Kimi K3 pelee ahí arriba dice bastante de dónde quedó la vara.",
+      "source": "https://www.primeintellect.ai/research/nanogpt-speedrun",
+      "sourceLabel": "primeintellect.ai",
+      "published_at": "2026-08-22T22:14:27+00:00",
+      "kind": ["codigo", "research"]
+    },
+    {
+      "id": "simulation-cheaper-faster",
+      "tag": "Latent Space",
+      "headline": "Simulación: 10% peor, 100x más barata, 10000x más rápida",
+      "take": "Latent Space frena un viernes tranqui para argumentar por qué la simulación se está comiendo el mundo AI: el tradeoff de costo y velocidad es demasiado bueno para ignorarlo.",
+      "context": "En una reflexión de fin de semana, Latent Space sostiene que las técnicas de simulación ganan porque, aún siendo ~10% peores en calidad, salen 100x más baratas y 10000x más rápidas. El post hila varios temas del año: Z.ai GLM, el pivot de Poolside, los ejes de AI for Science y el pod de Simile.",
+      "editorial": "El take de Posta: cuando algo es un orden de magnitud más barato, ese 10% de calidad que perdés casi nunca importa. Es la clase de tradeoff que redibuja industrias enteras.",
+      "source": "https://www.latent.space/p/ainews-10-worse-100x-cheaper-10000x",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-22T07:36:00+00:00",
+      "kind": ["research", "negocio"]
+    },
+    {
+      "id": "agent-harness-evolution",
+      "tag": "Latent Space",
+      "headline": "Por qué los agentes de golpe empezaron a funcionar",
+      "take": "Cerca de Navidad 2025 los AI engineers notaron que los agentes 'de repente andaban'. Latent Space desarma por qué pasó justo ahí.",
+      "context": "El ensayo argumenta que el salto no fue una sola cosa sino la confluencia de dos: modelos que cruzaron un umbral de capacidad y los wrappers (los harness) que finalmente maduraron. La tesis es que el harness alrededor del modelo pesa tanto como el modelo en sí.",
+      "editorial": "El take de Posta: coincide fuerte con lo que se ve en la cancha. El harness dejó de ser plomería y pasó a ser producto — quien lo arma bien le saca jugo al mismo modelo que usan todos.",
+      "source": "https://www.latent.space/p/attention-interface",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-22T07:30:52+00:00",
+      "kind": ["agentes"]
+    },
+    {
+      "id": "simile-series-b",
+      "tag": "Simile AI",
+      "headline": "Simile AI levanta una Series B de US$2B para simular humanos",
+      "take": "La startup de simulación cerró una ronda gigante con Fei-Fei Li y Karpathy entre los backers, corriendo decenas de millones de simulaciones para clientes Fortune 100.",
+      "context": "Simile AI, del investigador Joon Sung Park, anunció una Series B de US$2B liderada por GreenOaks e Index Ventures, con Fei-Fei Li y Andrej Karpathy entre los inversores. Corre decenas de millones de simulaciones para clientes Fortune 100 como CVS, con 85-99% de accuracy comparado contra humanos reales. La charla salió en el pod de Latent Space.",
+      "editorial": "El take de Posta: US$2B para simular gente es una apuesta enorme, pero si de verdad clavás 85-99% de accuracy te comés encuestas y focus groups enteros. Que Fei-Fei y Karpathy pongan la firma no es poca cosa.",
+      "source": "https://www.latent.space/p/simile",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-08-21T23:37:38+00:00",
+      "kind": ["negocio", "research"]
+    }
+  ]
+}

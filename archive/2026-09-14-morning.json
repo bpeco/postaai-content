@@ -1,0 +1,80 @@
+{
+  "date": "2026-09-14",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 513,
+  "status": "published",
+  "cards": [
+    {
+      "id": "perplexity-gpt6-astra",
+      "tag": "OpenAI",
+      "headline": "Perplexity le confía sistemas end-to-end a GPT-6 Astra",
+      "take": "Perplexity dice que con Astra ya deja al modelo escribir comunicaciones, editar software y monitorear producción, y lo chequea mucho menos seguido que antes.",
+      "context": "En un caso publicado por OpenAI, el cofundador de Perplexity Johnny Ho cuenta que GPT-6 Astra le permite tomar tareas de búsqueda y aplicarlas a sistemas reales: craftear comunicaciones, editar sistemas en vivo y monitorear el software de producción. Una de las aplicaciones que más le sirve es que el modelo arme programas de testing alrededor de una app, generando respuestas realistas para probar el workflow de punta a punta. Ho dice que ya le tienen confianza para sistemas completos y lo supervisan menos que a generaciones anteriores.",
+      "editorial": "El take de Posta: que un player como Perplexity blanquee que afloja el ojo humano sobre producción es la señal más concreta de que los modelos frontier pasaron de 'copiloto' a 'operario'. Buenísimo para la productividad, filoso para el día que algo se rompa sin nadie mirando.",
+      "source": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-09-14T00:00:00Z",
+      "kind": ["agentes", "modelos"]
+    },
+    {
+      "id": "fable-cyphral-distich",
+      "tag": "Anthropic",
+      "headline": "Claude Fable 5.1 resolvió un cifrado de 370 años en un día",
+      "take": "Le tiraron a Fable 5.1 la Cyphral Distich, un criptograma sin resolver desde el 1600, y lo craqueó en 44 minutos de laburo real.",
+      "context": "Vals.ai le dio a Claude Fable 5.1 una tarea abierta: resolver la Cyphral Distich de Sir Thomas Urquhart, un criptograma de 64 números planteado como problema abierto en 1899 y listado entre los top 50 mensajes cifrados sin resolver. Según el post, tras 44 minutos, 176k tokens y cero intervenciones humanas, el modelo llegó a una solución apoyándose en dos pistas que los humanos habían pasado por alto: que el cifrado va justo después de las 32 'Proquiritations' de Urquhart, y una pista escondida en el poema que lo acompaña.",
+      "editorial": "El take de Posta: 1021 puntos y 446 comentarios en HN no es poco, pegó fuerte. Un one-shot sobre un problema que resistió más de un siglo es justo el tipo de demo que muestra razonamiento de verdad y no memorización. Ojo igual: falta que expertos en cifrados históricos validen que la solución cierra.",
+      "source": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
+      "sourceLabel": "vals.ai",
+      "published_at": "2026-09-13T21:06:13Z",
+      "kind": ["modelos", "research"]
+    },
+    {
+      "id": "open-models-reading-list",
+      "tag": "Interconnects",
+      "headline": "Una reading list para ponerte al día con los modelos abiertos",
+      "take": "Nathan Lambert compiló lo mejor que se escribió sobre open models en los últimos años, pensado para quien quiere entender el estado del arte de una.",
+      "context": "En su newsletter Interconnects, Nathan Lambert publicó una lista curada de lecturas sobre modelos abiertos: qué son, por qué las empresas los liberan, cómo se relacionan con la estrategia de negocio y qué riesgos traen. Incluye piezas de Bill Gurley sobre estrategia open-source, el ensayo de Zuckerberg sobre por qué Meta libera Llama, y el marco de Irene Solaiman sobre pensar la apertura como un gradiente y no como binario abierto/cerrado. La armó preparando material para escritos de política pública.",
+      "editorial": "El take de Posta: si el debate abierto vs cerrado te agarró desprevenido, esto es el atajo. Que alguien de adentro del ecosistema lo ordene para gente de policy dice que la pelea por los modelos abiertos ya es tema de Estado, no de nerds.",
+      "source": "https://www.interconnects.ai/p/open-source-ai-reading-list",
+      "sourceLabel": "interconnects.ai",
+      "published_at": "2026-09-14T00:22:51Z",
+      "kind": ["open-source", "research"]
+    },
+    {
+      "id": "hp-zgx-fury-gb300",
+      "tag": "HP",
+      "headline": "La HP ZGX Fury ya se puede pedir: GB300 y 748GB de memoria unificada",
+      "take": "HP abrió los pedidos de su estación de AI ZGX Fury, una caja de inferencia con el superchip GB300 de Nvidia pensada para que un equipo la corra sin data center atrás.",
+      "context": "HP puso a la venta la ZGX Fury, su versión del diseño DGX Station de Nvidia, armada alrededor del superchip GB300 Grace Blackwell Ultra con 748GB de memoria unificada y hasta 20 petaFLOPS de cómputo FP4. La posiciona menos como workstation personal y más como caja de inferencia compartida para un departamento, una fábrica o una sucursal. Suma una colaboración con Red Hat y Nvidia para correr Red Hat AI Factory arriba. StorageReview dice que ya tiene una en el lab y que viene review completo.",
+      "editorial": "El take de Posta: la movida es meter compute de data center en el borde, al lado de donde pasan las cosas. Si la inferencia local en serio se vuelve una compra de oficina y no un proyecto de infra, cambia bastante quién puede correr modelos grandes sin alquilar la nube.",
+      "source": "https://www.storagereview.com/news/hp-zgx-fury-is-now-orderable-gb300-superchip-748gb-unified-memory-and-a-red-hat-ai-factory-plan-for-the-edge",
+      "sourceLabel": "storagereview.com",
+      "published_at": "2026-09-14T11:05:25Z",
+      "kind": ["producto", "negocio"]
+    },
+    {
+      "id": "forward-deployed-engineer-rise",
+      "tag": "Latent Space",
+      "headline": "El Forward Deployed Engineer es el laburo más caliente de la AI",
+      "take": "Labs, startups y fondos de PE están contratando ingenieros para meterse adentro de las operaciones del cliente y resolverle los problemas, pero casi nadie coincide en qué tienen que lograr.",
+      "context": "En Latent Space, Vinoo Ganesh (CEO de Kepler) desarma el rol del Forward Deployed Engineer (FDE): ingenieros que se sientan dentro de la operación del cliente para resolver sus problemas, una figura que labs, startups y firmas de private equity están contratando a full. Su punto es que casi ninguno se pone de acuerdo en qué se supone que esos ingenieros tienen que lograr ni cuál es la estrategia detrás del hiring. El post apunta a marcar buenas prácticas y a diferenciar el FDE de la consultoría clásica.",
+      "editorial": "El take de Posta: que se cotice tanto meter un ingeniero adentro del cliente dice que la AI todavía no se vende sola, necesita a alguien que la haga funcionar puertas adentro. Es la versión 2026 de 'el software es fácil, integrarlo es el infierno'.",
+      "source": "https://www.latent.space/p/forward-deployed-engineer-best-practices",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-09-12T15:01:19Z",
+      "kind": ["negocio"]
+    },
+    {
+      "id": "watch-ai-bio-materials-risk",
+      "tag": "LessWrong",
+      "headline": "Por qué mirar de cerca lo que la AI puede hacer en biología y materiales",
+      "take": "Un ensayo en LessWrong propone usar las habilidades de la AI en ciencia de materiales y biociencias como sistema de alerta temprana para el riesgo de bioarmas.",
+      "context": "Yair Halberstadt argumenta en LessWrong que el riesgo de corto plazo no es un AI superinteligente, sino un LLM algo más capaz con habilidades desparejas. Su tesis: diseñar virus complejos requiere iterar en un laboratorio real muchas veces, una barra mucho más alta que engañar a un lab una sola vez. Propone que la primera evidencia de peligro serán las capacidades de la AI en materiales y biología: si un modelo llegara a resolver de un saque cosas como superconductores a temperatura ambiente o curas del cáncer, habría que preocuparse; si no puede, sugiere enfocarse en otros modelos de amenaza.",
+      "editorial": "El take de Posta: es una sola opinión de blog con poco tráfico, tomala como marco de pensamiento, no como consenso. Igual el enfoque está bueno: en vez de agitar el fantasma del apocalipsis, propone una métrica concreta y chequeable para saber cuándo asustarse posta.",
+      "source": "https://www.lesswrong.com/posts/SCtkSz4nQ9icLZ4uq/watch-ai-materials-science-and-bioscience-abilities-closely",
+      "sourceLabel": "lesswrong.com",
+      "published_at": "2026-09-14T11:01:00Z",
+      "kind": ["regulacion", "research"]
+    }
+  ]
+}

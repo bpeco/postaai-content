@@ -1,0 +1,141 @@
+{
+  "date": "2026-08-10",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 444,
+  "status": "published",
+  "cards": [
+    {
+      "id": "oai-astra-pause",
+      "tag": "OpenAI",
+      "headline": "OpenAI frena Astra por riesgo de ciber",
+      "take": "Evaluaciones internas sugieren que el modelo podría rozar capacidades 'Críticas' de ciberseguridad, incluido desarrollo autónomo de exploits. Freno de mano puesto.",
+      "context": "Según The Rundown y TLDR, OpenAI pausó el trabajo sobre su próximo modelo Astra después de que evaluaciones internas indicaran que podría acercarse a un nivel 'Crítico' en capacidades de ciberseguridad, incluyendo desarrollo autónomo y avanzado de exploits. Es un freno preventivo mientras revisan los riesgos.",
+      "editorial": "El take de Posta: que una empresa frene su propio modelo top por miedo a lo que sabe hacer es la noticia. O el framework de seguridad funciona posta, o es un mensaje para reguladores. Las dos cosas pueden ser ciertas.",
+      "source": "https://www.therundown.ai/p/openai-puts-the-safety-brakes-on-astra",
+      "sourceLabel": "therundown.ai",
+      "published_at": "2026-08-10T09:00:00Z",
+      "kind": ["modelos", "regulacion"]
+    },
+    {
+      "id": "oai-daybreak-cyber",
+      "tag": "OpenAI",
+      "headline": "OpenAI lanza GPT-5.6-Cyber y abre Daybreak a defensores",
+      "take": "Un modelo entrenado específico para ciberseguridad, con dos tiers de acceso: Blue para defensa general y Red para research ofensivo autorizado.",
+      "context": "OpenAI expandió Daybreak con dos niveles de acceso: Daybreak Blue (modelos general-purpose como GPT-5.6 Sol, con safeguards para trabajo defensivo) y Daybreak Red (modelos cyber-específicos para research de vulnerabilidades y validación de exploits autorizada). Ahí presentó GPT-5.6-Cyber, construido sobre GPT-5.6 Sol y entrenado para tareas como encontrar zero-days y armar exploit chains, bajando refusals en tareas dual-use de mayor riesgo. Suma partners como Accenture, IBM, CrowdStrike, Palo Alto y Cloudflare.",
+      "editorial": "El take de Posta: OpenAI frena Astra por 'muy peligroso' y el mismo día abre un modelo que arma exploit chains para 'los buenos'. La línea entre defensa y ataque es finita, y depende 100% de a quién le das la llave.",
+      "source": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-08-10T10:00:00Z",
+      "kind": ["modelos", "regulacion"]
+    },
+    {
+      "id": "oai-texas-infra",
+      "tag": "OpenAI",
+      "headline": "OpenAI le escribe a Abbott por infra de AI en Texas",
+      "take": "Carta al gobernador comprometiéndose a un desarrollo 'responsable' de infraestructura de AI en Texas, laburando con utilities y comunidades locales.",
+      "context": "OpenAI envió una carta al gobernador de Texas, Greg Abbott, delineando su compromiso con un desarrollo responsable de infraestructura de AI en el estado. Dice que quiere trabajar con líderes estatales y locales, empresas de servicios públicos y comunidades para que la infra de AI traiga beneficios concretos a los texanos.",
+      "editorial": "El take de Posta: mientras todos hablan de modelos, la pelea real es por energía y terreno para datacenters. Cartas a gobernadores es OpenAI jugando al lobby de infraestructura, que es donde se define quién escala.",
+      "source": "https://openai.com/index/responsible-ai-infrastructure-texas",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-08-10T14:00:00Z",
+      "kind": ["regulacion", "negocio"]
+    },
+    {
+      "id": "oai-modelml",
+      "tag": "OpenAI",
+      "headline": "Model ML arma PowerPoints y Excels con GPT-5.6 Sol",
+      "take": "Agentes que llevan un pedido financiero de la research al deck final editable, usando 21% menos tokens por presentación que Fable 5.",
+      "context": "La startup Model ML usa GPT-5.6 Sol en workflows que generan archivos PowerPoint y Excel editables con fuentes trazables. Según OpenAI, logra 21% menos tokens por deck que Fable 5 y 36% menos por workbook de Excel que Opus 5, además de armar un tearsheet a medida en 5 minutos contra la hora que llevaba antes. Un agente central planifica, elige herramientas y rutea cada paso al modelo que mejor le calza.",
+      "editorial": "El take de Posta: el 'último kilómetro' de finanzas —formatear el deck, chequear cada número— es justo lo que nadie quiere hacer. Si los agentes lo cierran bien, ahí hay ahorro real, no demo.",
+      "source": "https://openai.com/index/model-ml",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-08-10T12:00:00Z",
+      "kind": ["negocio", "agentes"]
+    },
+    {
+      "id": "claude-riemann",
+      "tag": "Anthropic",
+      "headline": "Claude le metió mano a la hipótesis de Riemann",
+      "take": "No la resolvió (nadie lo hizo desde 1859), pero de paso mejoró una cota histórica: subió del 41,6% al 67,2% de ceros que la cumplen.",
+      "context": "Anthropic contó que le pidió a una versión de investigación de Claude que encarara la hipótesis de Riemann, uno de los problemas abiertos más famosos de la matemática. No la probó, pero mejoró una cota inferior de larga data sobre la fracción de ceros de la función zeta que satisfacen la hipótesis, llevándola del 41,6% al 67,2%. Dos matemáticos de Anthropic validaron el paper y Claude produjo además una prueba formalmente verificable; los expertos Brian Conrey y Dan Goldston revisaron el trabajo.",
+      "editorial": "El take de Posta: que un modelo mueva una cota que a los humanos les costó décadas es un golazo, aunque Anthropic aclare que no lleva a resolver Riemann. La velocidad a la que la AI avanza en mates ya no es chiste.",
+      "source": "https://www.anthropic.com/research/riemann-zeta",
+      "sourceLabel": "anthropic.com",
+      "published_at": "2026-08-10T00:00:00Z",
+      "kind": ["research"]
+    },
+    {
+      "id": "claude-code-auto",
+      "tag": "Anthropic",
+      "headline": "Claude Code pone el modo auto por default",
+      "take": "Desde el 14 de agosto, la mayoría de las acciones corren sin pedirte permiso a cada rato. Para Pro, Max y Team.",
+      "context": "Según TLDR, Anthropic anunció que el modo auto de Claude Code pasa a ser el default para usuarios Pro, Max y Team a partir del 14 de agosto de 2026, permitiendo que la mayoría de las acciones procedan sin prompts de aprobación.",
+      "editorial": "El take de Posta: menos clicks de 'permitir' es más flow, pero también más soga para colgarse. Que sea default y no opt-in dice que Anthropic ya confía bastante en que no te rompe el repo.",
+      "source": "https://tldr.tech/ai/2026-08-10",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-10T00:00:00Z",
+      "kind": ["codigo", "producto"],
+      "product": "Claude Code"
+    },
+    {
+      "id": "xai-imagine-2",
+      "tag": "xAI",
+      "headline": "xAI saca Imagine Image 2.0 en Grok",
+      "take": "Más control para laburo creativo con features tipo Magic Wand y Smart Resize. Segundo puesto global en text-to-image y edición.",
+      "context": "xAI lanzó Imagine Image 2.0 dentro de Grok, sumando control para trabajo creativo con funciones como Magic Wand y Smart Resize. Según TLDR, quedó segundo a nivel global en text-to-image y edición de imágenes. Hay una API planeada, pero por ahora el modelo solo está disponible vía la web y la app de Grok.",
+      "editorial": "El take de Posta: xAI viene picando en punta en generación de imágenes y callado. Que todavía no haya API lo mantiene encerrado en Grok, pero un segundo puesto global no se compra con marketing.",
+      "source": "https://tldr.tech/ai/2026-08-10",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-10T00:00:00Z",
+      "kind": ["producto", "modelos"]
+    },
+    {
+      "id": "meta-open-models",
+      "tag": "Meta",
+      "headline": "Meta vuelve a los modelos abiertos y Zuck tira palos",
+      "take": "Zuckerberg cargó contra los rivales 'cerrados' de AI mientras Meta anuncia su regreso a los modelos open. La grieta open-vs-closed, otra vez caliente.",
+      "context": "Según el Financial Times, Mark Zuckerberg atacó a los rivales 'cerrados' de AI al tiempo que Meta anuncia su vuelta a los modelos abiertos. El artículo está detrás del paywall del FT, así que el detalle fino queda por confirmar, pero el título marca un giro estratégico claro de vuelta al open-source.",
+      "editorial": "El take de Posta: Meta usa 'abierto' como arma de marketing cada vez que le conviene. Igual, que el jugador más grande empuje open pone presión real sobre los que cobran por API.",
+      "source": "https://www.ft.com/content/4e3957f8-ea7c-4c46-a3de-cdce8e526878",
+      "sourceLabel": "ft.com",
+      "published_at": "2026-08-10T14:06:22Z",
+      "kind": ["open-source", "negocio"]
+    },
+    {
+      "id": "stoa-gpu-market",
+      "tag": "Stoa Markets",
+      "headline": "Stoa Markets: un mercado para comprar y vender GPUs",
+      "take": "Una startup de YC que quiere ser el price-discovery de las GPUs: H100, H200, B200 con contrapartes verificadas y precios de referencia.",
+      "context": "Stoa Markets (YC S26) se lanzó en Hacker News como un marketplace para comprar y vender GPUs y servidores de AI con contrapartes verificadas y descubrimiento de precios. Apunta a ordenar un mercado hoy fragmentado entre asignación de OEMs, capacidad de nube, brokers y vendedores secundarios, con RFQs estructuradas y precios firmes por SKU, condición y timing de entrega.",
+      "editorial": "El take de Posta: que hagan falta 'mercados' para GPUs muestra lo desesperado que está todo el mundo por conseguir cómputo. Cuando el hardware se comercia como commodity, sabés que la fiebre es posta.",
+      "source": "https://www.stoaexchange.com",
+      "sourceLabel": "stoaexchange.com",
+      "published_at": "2026-08-10T16:35:27Z",
+      "kind": ["negocio"]
+    },
+    {
+      "id": "docker-sandboxes",
+      "tag": "Docker",
+      "headline": "Docker saca Sandboxes descartables para agentes de AI",
+      "take": "Cajas aisladas para correr Claude Code, Codex o Copilot en 'modo YOLO' sin que te toquen la compu. Cada agente en su microVM.",
+      "context": "Docker lanzó Sandboxes: entornos desechables y aislados para correr agentes de AI como Claude Code, Copilot CLI, Codex, OpenCode y Kiro de forma segura y desatendida. Cada agente corre en una microVM dedicada con solo tu workspace montado, puede instalar paquetes, modificar configs y hasta levantar sus propios containers, sin permission prompts y sin tocar tu host. Se instala por brew, winget o curl.",
+      "editorial": "El take de Posta: el 'modo YOLO' de dejar al agente hacer lo que quiera solo funciona si podés tirar el entorno a la basura después. Docker vio el miedo de todos a que un agente les rompa la máquina y lo convirtió en producto.",
+      "source": "https://www.docker.com/products/docker-sandboxes/",
+      "sourceLabel": "docker.com",
+      "published_at": "2026-08-10T06:02:38Z",
+      "kind": ["agentes", "codigo"]
+    },
+    {
+      "id": "google-ads-ai",
+      "tag": "Google",
+      "headline": "Google mete AI y agentes en Ads y Analytics",
+      "take": "Resúmenes automáticos en la home, reportes con prompts de texto y benchmark contra negocios parecidos. Todo para que muevas campañas más rápido.",
+      "context": "Google anunció nuevas funciones de AI y experiencias agénticas en Google Ads y Google Analytics: resúmenes automáticos que marcan cambios de performance en la home, generación de reportes visuales a partir de prompts de texto, y comparación de resultados contra negocios similares. El objetivo declarado es acortar el camino de dato a decisión de marketing.",
+      "editorial": "El take de Posta: Google sabe que su plata sale de Ads, así que mete AI donde más le rinde el bolsillo. Menos anuncio grosso, más plomería útil para el que labura pauta.",
+      "source": "https://blog.google/products/ads-commerce/google-ads-analytics-ai-updates/",
+      "sourceLabel": "blog.google",
+      "published_at": "2026-08-10T14:30:00Z",
+      "kind": ["producto", "negocio"]
+    }
+  ]
+}

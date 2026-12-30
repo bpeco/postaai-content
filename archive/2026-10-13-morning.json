@@ -1,0 +1,140 @@
+{
+  "date": "2026-10-13",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 571,
+  "status": "published",
+  "cards": [
+    {
+      "id": "meta-muse-wonder",
+      "tag": "Meta",
+      "headline": "Meta por fin tiene su línea frontier: Muse Wonder",
+      "take": "Después de 14 meses, MSL soltó Muse Wonder y Muse Wonder Full, su familia frontier para pelearla mano a mano con OpenAI y Anthropic.",
+      "context": "Según la cobertura de AINews en Latent Space, Meta Superintelligence Labs completó su línea frontier con Muse Wonder —al nivel de sus modelos Spark y Glimmer—, igual que OpenAI tiene Sol/Terra/Luna y Anthropic Opus/Sonnet/Haiku. Muse no declara un tamaño puntual, pero Muse Wonder Full le gana a Fable y Astra en algunos benchmarks, con distintos grados de posttraining.",
+      "editorial": "El take de Posta: 14 meses para llegar al frontier es un montón en estos tiempos, pero que Wonder Full ya le gane a modelos top en benchmarks sueltos dice que Meta volvió a la pelea posta.",
+      "source": "https://www.latent.space/p/ainews-meta-muse-wonder-and-wonder",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-10-13T09:37:04Z",
+      "kind": ["modelos"]
+    },
+    {
+      "id": "anthropic-dynamic-workflows",
+      "tag": "Anthropic",
+      "headline": "Anthropic suma 'flows': workflows dinámicos para coordinar agents de Claude",
+      "take": "En el AI Engineer NYC, Anthropic mostró cómo orquestar sus Claude Managed Agents con una feature nueva que estrenó el viernes.",
+      "context": "CJ Avilla y Harrison Stall, del staff técnico de Anthropic, abrieron la conferencia AI Engineer New York 2026 con workshops sobre orquestación de Claude Managed Agents. El plato fuerte fue 'dynamic workflows' —o simplemente 'flows'—, una feature recién anunciada el viernes para coordinar agentes.",
+      "editorial": "El take de Posta: todos los labs están corriendo para resolver la orquestación de agentes; que Anthropic lo muestre en vivo en una conf de ingenieros marca que la pelea ahora es por el tooling, no solo por el modelo.",
+      "source": "https://www.latent.space/p/claude-dynamic-workflows",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-10-12T18:18:17Z",
+      "kind": ["agentes", "producto"]
+    },
+    {
+      "id": "arxiv-hidden-capabilities",
+      "tag": "arXiv",
+      "headline": "Un paper muestra que un modelo puede esconder capacidades a prueba de auditoría",
+      "take": "Investigadores demostraron que se pueden incrustar redes neuronales encriptadas dentro de los pesos de un modelo, imposibles de elicitar sin el trigger secreto.",
+      "context": "El paper (arXiv, aceptado en NeurIPS 2026) construye backdoors que embeben redes encriptadas en los pesos del modelo anfitrión y las ejecutan solo al recibir un disparador secreto. Usando 'digital lockers', esos circuitos quedan provablemente difíciles de elicitar o interpretar incluso con acceso total a los pesos. Lo probaron resistiendo fine-tuning, ruido en pesos y búsqueda de triggers por gradiente, sobre una tarea proxy de capacidades tipo CBRN.",
+      "editorial": "El take de Posta: si las capacidades peligrosas se pueden esconder con garantías criptográficas, las evaluaciones de seguridad basadas en 'probá a ver qué sabe hacer' tienen un agujero serio.",
+      "source": "https://arxiv.org/abs/2610.13928",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-10-13T02:07:08Z",
+      "kind": ["research"]
+    },
+    {
+      "id": "embeddinggemma-transcribe",
+      "tag": "Google DeepMind",
+      "headline": "Convirtieron un modelo de embeddings en transcriptor: 1 hora de audio en 13s",
+      "take": "Un proyecto agarró EmbeddingGemma 2 de Google y lo transformó en speech-to-text que corre entero en una MacBook Air, sin tocar la nube.",
+      "context": "EmbeddingGemma 2 es un modelo de embeddings multimodal (texto, imagen, audio y video en un mismo espacio). El proyecto deja el encoder de audio igual y entrena solo un pequeño 'reader' que mapea cada tajada de audio al espacio de texto y elige la palabra más cercana entre ~229.000. Corre en el Neural Engine y transcribe una hora en ~13s en una MacBook Air base, con un error de palabra de ~5% (contra 2-3% de los modelos líderes).",
+      "editorial": "El take de Posta: que un modelo que nunca se entrenó para hablar transcriba on-device y gratis es una locura de eficiencia; el 5% de error todavía lo deja lejos de los top, pero la dirección está buenísima.",
+      "source": "https://eg2.haku.sh/",
+      "sourceLabel": "haku.sh",
+      "published_at": "2026-10-13T11:27:14Z",
+      "kind": ["open-source", "producto"]
+    },
+    {
+      "id": "pdftomp3-mcp-audiobooks",
+      "tag": "PDF TO MP3",
+      "headline": "Un MCP para hacer audiolibros con la suscripción de AI que ya pagás",
+      "take": "Show HN: PDF TO MP3 se conecta como servidor MCP a Claude o Codex y usa tu suscripción para procesar el documento; la voz la pagás aparte por API.",
+      "context": "La herramienta se agrega como servidor MCP (Streamable HTTP) en Codex o Claude. El procesamiento del PDF corre vía MCP contra tu suscripción ya paga, mientras que la generación de voz se factura por uso con una API key de Google u OpenAI. El flujo: conectás la cuenta, cargás la key de voz y le pedís al chat que convierta el PDF en audiolibro.",
+      "editorial": "El take de Posta: apalancar vía MCP la suscripción que ya tenés y pagar solo el TTS es un hack de costos piola; muestra cuánto se está moviendo el ecosistema de MCP para producto real.",
+      "source": "https://pdftomp3.com/connect-ai/",
+      "sourceLabel": "pdftomp3.com",
+      "published_at": "2026-10-13T10:08:34Z",
+      "kind": ["producto", "codigo"]
+    },
+    {
+      "id": "unsiloed-typesafe-jev",
+      "tag": "Unsiloed",
+      "headline": "Unsiloed + TypeSafe Jev: un juez que atrapa los errores de extracción de documentos",
+      "take": "La idea: un pipeline puede leer bien un dato y aun así pasar basura; acá combinan extracción estructurada con un modelo-juez que decide qué campos revisar.",
+      "context": "Unsiloed extrae campos estructurados de un documento y los ubica en la página; Jev, de TypeSafe, evalúa esa info contra preguntas puntuales y devuelve respuestas tipadas (una probabilidad de verdad, una elección entre opciones o un score con rúbrica). Cruzando ambos deciden qué campos necesitan revisión humana —por ejemplo, un cero de más que sobrevive a un OCR excelente.",
+      "editorial": "El take de Posta: sumar un modelo-juez tipado arriba de la extracción es la movida correcta para document AI; el detalle llamativo es que Unsiloed ya le vende a agentes directamente, con precios y pago self-serve.",
+      "source": "https://www.unsiloed.ai/blog/document-review-unsiloed-typesafe-jev",
+      "sourceLabel": "unsiloed.ai",
+      "published_at": "2026-10-13T08:24:51Z",
+      "kind": ["agentes", "codigo"]
+    },
+    {
+      "id": "humanitys-sixth-sense-benchmark",
+      "tag": "Scale AI",
+      "headline": "Un benchmark nuevo expone que a la AI le falta 'sexto sentido' visual",
+      "take": "Humanity's Sixth Sense, de las startups Elorian y Scale AI, apunta a las fallas de razonamiento visual intuitivo de los modelos actuales.",
+      "context": "El newsletter Import AI (edición 476) reseña un benchmark nuevo llamado Humanity's Sixth Sense, construido y publicado por Elorian y Scale AI, que resalta las limitaciones de los sistemas de AI en razonamiento visual intuitivo. El resto de la edición toca creatividad y RSI, modelos open-weight y AI en el espacio.",
+      "editorial": "El take de Posta: cada vez que sale un benchmark que expone lo que los modelos NO pueden, es sano; el razonamiento visual intuitivo sigue siendo un agujero que los números de siempre tapan.",
+      "source": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+      "sourceLabel": "importai.substack.com",
+      "published_at": "2026-10-12T12:30:39Z",
+      "kind": ["research"]
+    },
+    {
+      "id": "anthropic-self-replication-iot",
+      "tag": "Anthropic",
+      "headline": "Anthropic avisa: modelos chicos podrían autorreplicarse en hornos y TV boxes",
+      "take": "El Frontier Red Team dice que modelos chicos están a meses de poder autorreplicarse en dispositivos IoT comerciales, difíciles de apagar porque no hay un punto central.",
+      "context": "Según el equipo, un modelo de 9B logró correr inferencia en 8 de 9 tipos de hardware probados, y modelos de hasta 30B ya completan muchos pasos sueltos de replicación (aunque fallan al encadenarlos end to end). En sus evaluaciones simplificadas, GLM-5.2 y modelos más fuertes ya logran replicación end to end; si los modelos chicos mejoran a su ritmo histórico, llegarían a ese nivel para fin de año, con un tiempo de duplicación de días.",
+      "editorial": "El take de Posta: un bicho que se copia solo en aparatos random de la casa y encima aprende hardware desconocido suena a ciencia ficción, pero que lo publique el propio red team de Anthropic con números le pone peso.",
+      "source": "https://www.anthropic.com/research/self-replicating-ai",
+      "sourceLabel": "anthropic.com",
+      "published_at": "2026-10-12T00:00:00Z",
+      "kind": ["research", "regulacion"]
+    },
+    {
+      "id": "anthropic-distillation-defenses",
+      "tag": "Anthropic",
+      "headline": "Anthropic dice que frenó entre 90 y 99% de los ataques de destilación a Claude",
+      "take": "Nuevos métodos redujeron cuánta data logran extraer los 'distillers' que copian capacidades de Claude con redes de cuentas truchas.",
+      "context": "Anthropic afirma que en los últimos meses bajó la efectividad de los ataques de destilación —campañas encubiertas a escala industrial para extraer capacidades de un modelo y replicarlas en otro sin autorización—, con evidencia temprana de un recorte del 90 al 99% en la data cosechada. Menciona que Zhipu destiló capacidades cyber de modelos líderes de EE.UU. para desarrollar GLM-5.3 e intentó destilar Claude Fable 5, cambiando a un modelo más viejo cuando sus safeguards cyber le degradaron los ataques.",
+      "editorial": "El take de Posta: la destilación ilícita es la forma más barata de alcanzar el frontier, así que mostrar un 90-99% de freno es un golpe real en esa carrera —y un recordatorio de cuánto se juega en lo geopolítico.",
+      "source": "https://www.anthropic.com/research/distillation-defenses",
+      "sourceLabel": "anthropic.com",
+      "published_at": "2026-10-12T00:00:00Z",
+      "kind": ["research", "negocio"]
+    },
+    {
+      "id": "nvidia-reflection-talks",
+      "tag": "Nvidia",
+      "headline": "Nvidia tantea agrandar su apuesta en Reflection AI (o comprarla)",
+      "take": "Según TLDR AI, Nvidia está en charlas tempranas para subir su inversión en Reflection AI u ofrecerle poder de cómputo, y no se descarta una oferta de adquisición.",
+      "context": "Reflection AI estrenó este mes su primer modelo open-weight, Beam, pensado para rendir en coding y tareas de agentes para clientes business y developers, más barato que varios competidores. Las conversaciones con Nvidia podrían derivar en más inversión, un acuerdo de cómputo o incluso una compra.",
+      "editorial": "El take de Posta: Nvidia metiendo plata o compute en labs de modelos abiertos es la jugada de siempre —asegurarse de que todos corran sobre sus chips—; si termina en adquisición, es otra señal de consolidación.",
+      "source": "https://tldr.tech/ai/2026-10-12",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-10-12T00:00:00Z",
+      "kind": ["negocio", "open-source"]
+    },
+    {
+      "id": "gemini-4-argon-carbon",
+      "tag": "Google DeepMind",
+      "headline": "Aparecen pistas de Gemini 4 Argon mientras Google testea el checkpoint Carbon",
+      "take": "Cambios recientes en Antigravity dejaron ver referencias a Gemini 4 Argon, con tres configuraciones de contexto de hasta 900K tokens.",
+      "context": "Según TLDR AI, Google parece estar preparando el lanzamiento público de Gemini 4 Argon: su selector de modelos en Antigravity ya lo menciona. Trae tres configs de contexto —256K por defecto, 512K (~1.3x de quota por turno) y 900K (~1.8x)—, y Gemini Web ahora soporta esfuerzo de pensamiento bajo, medio y alto en los modelos disponibles.",
+      "editorial": "El take de Posta: contextos de 900K y niveles de 'thinking effort' configurables muestran que la pelea de modelos ya no es solo tamaño, es cuánto podés pagar por turno; Google afinando eso en público es Gemini 4 asomando.",
+      "source": "https://tldr.tech/ai/2026-10-12",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-10-12T00:00:00Z",
+      "kind": ["modelos"]
+    }
+  ]
+}

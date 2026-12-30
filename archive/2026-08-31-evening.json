@@ -1,0 +1,105 @@
+{
+  "date": "2026-08-31",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 486,
+  "status": "published",
+  "cards": [
+    {
+      "id": "openai-corta-cursor",
+      "tag": "OpenAI",
+      "headline": "OpenAI le corta el chorro a Cursor tras la compra de SpaceX",
+      "take": "OpenAI va a terminar el contrato con Cursor después de que SpaceX se lo comprara. La bronca es con las empresas de Musk.",
+      "context": "OpenAI planea terminar su contrato con Cursor tras la adquisición del editor por parte de SpaceX, alegando violaciones de contrato de las empresas de Elon Musk. El corte está programado para el 12 de noviembre, dándole tiempo a los devs para migrar antes de que se apague la integración.",
+      "editorial": "El take de Posta: la guerra Altman-Musk ya no es de tuits, ahora se pelea cortando integraciones. Los que laburan con Cursor sobre modelos de OpenAI son los que pagan el plato roto.",
+      "source": "https://therundownai.beehiiv.com/p/openai-cuts-out-spacex-owned-cursor",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2026-08-31T10:00:00Z",
+      "kind": ["negocio", "codigo"]
+    },
+    {
+      "id": "chatgpt-ads-1b",
+      "tag": "OpenAI",
+      "headline": "ChatGPT Ads ya factura USD 1B anualizado en menos de 200 días",
+      "take": "La pata publicitaria de OpenAI llegó a mil palos de run rate anualizado y ahora se expande a India, Europa, Medio Oriente y Norte de África.",
+      "context": "OpenAI anunció que ChatGPT Ads alcanzó un run rate de USD 1.000 millones anualizados en menos de 200 días desde el lanzamiento, con decenas de miles de anunciantes. Desde hoy se pueden comprar anuncios directo por Ads Manager en India, Europa, Medio Oriente y Norte de África. El sistema usa el contexto de la conversación para mostrar avisos relevantes y banca el tier gratis para más de mil millones de usuarios semanales.",
+      "editorial": "El take de Posta: OpenAI dijo que nunca iba a meter ads y acá estamos. Con esa velocidad de facturación, la publicidad ya es una pata central del negocio, no un experimento.",
+      "source": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-08-31T04:00:00Z",
+      "kind": ["negocio", "producto"],
+      "product": "ChatGPT"
+    },
+    {
+      "id": "anthropic-self-improving",
+      "tag": "Anthropic",
+      "headline": "Anthropic muestra un adelanto de la AI que se mejora sola",
+      "take": "Nueva research de Anthropic: investigadores automatizados que hacen más seguros a otros modelos casi sin humanos en el medio.",
+      "context": "Anthropic publicó una investigación que ofrece un vistazo temprano a cómo podría ser la AI que se automejora en la práctica. Según el resumen, sus investigadores automatizados lograron hacer más seguros a otros modelos con poca intervención humana, lo que sugiere que la AI podría tomar una parte creciente de su propia investigación y desarrollo.",
+      "editorial": "El take de Posta: que la AI mejore la seguridad de la AI suena hermoso y aterrador a la vez. Es el sueño del alignment y también el primer paso del loop que muchos vienen temiendo.",
+      "source": "https://tldr.tech/ai/2026-08-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-31T00:00:00Z",
+      "kind": ["research", "agentes"]
+    },
+    {
+      "id": "nvidia-vera-rubin",
+      "tag": "Nvidia",
+      "headline": "La ventaja de Nvidia se corre más allá de la GPU",
+      "take": "Con la arquitectura Vera Rubin, Nvidia mete componentes como la CPU Vera para orquestar datos en megadatacenters, no solo procesadores brutos.",
+      "context": "Nvidia se está expandiendo más allá de las GPUs con su arquitectura Vera Rubin, que incluye componentes especializados como la CPU Vera para orquestar datos de forma eficiente. El giro apunta a optimizar la operación de datacenters a megaescala, enfocándose en manejar el flujo de datos más que solo fabricar procesadores potentes. Su ventaja temprana la deja bien parada frente a los rivales.",
+      "editorial": "El take de Posta: Nvidia no quiere venderte un chip, quiere venderte el datacenter entero. Ahí es donde se traba de verdad la pelea contra AMD y los chips caseros de los hyperscalers.",
+      "source": "https://tldr.tech/ai/2026-08-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-08-31T00:00:00Z",
+      "kind": ["negocio", "producto"]
+    },
+    {
+      "id": "apple-demanda-mac",
+      "tag": "Apple",
+      "headline": "A Apple la agarró desprevenida la demanda de Mac para AI",
+      "take": "El adelanto raro de los nuevos Mac mini y Mac Studio fue por un apetito enterprise inesperado: quieren correr modelos frontier en el escritorio.",
+      "context": "Según The Information, el anuncio inusualmente temprano de los nuevos Mac mini y Mac Studio se debió a una demanda enterprise sorprendentemente fuerte de hardware para AI. Apple promocionó la posibilidad de encadenar varios Mac Studio en un solo sistema para correr modelos frontier grandes. La empresa, reportadamente, no tenía equipo de ingeniería dedicado a clientes de negocio ni estrategia de AI enterprise, y hasta rechazó a empresas que querían comprar acceso a su Private Cloud Compute. La escasez global de memoria dejó muchas configuraciones sin stock por meses.",
+      "editorial": "El take de Posta: Apple tropezó con un mercado que no vio venir. Correr modelos locales en fierro Apple es tendencia posta, pero llegan tarde y sin equipo enterprise armado.",
+      "source": "https://www.macrumors.com/2026/08/30/apple-unexpected-mac-mini-and-studio-demand/",
+      "sourceLabel": "macrumors.com",
+      "published_at": "2026-08-31T12:41:22Z",
+      "kind": ["negocio", "producto"]
+    },
+    {
+      "id": "hebbian-hflow",
+      "tag": "Hebbian Robotics",
+      "headline": "Hebbian Robotics abre HFlow para pipelines de datos de robótica",
+      "take": "SDK open source (YC S26) para que equipos de robótica de cualquier tamaño controlen la calidad de sus datos multimodales.",
+      "context": "Hebbian Robotics (YC S26) lanzó HFlow, un SDK open source para pipelines de datos multimodales escalables en robótica y AI física. La idea es llevar prácticas de tooling que se desarrollan dentro de grandes equipos de robótica a equipos de cualquier tamaño. El foco está en el control de calidad: detectar si las cámaras se congelaron, los streams se desincronizaron o desaparecieron topics requeridos.",
+      "editorial": "El take de Posta: el cuello de botella de la robótica no es el modelo, son los datos. Que esto sea open source ayuda a los equipos chicos a jugar en una cancha que hoy dominan los gigantes.",
+      "source": "https://github.com/Hebbian-Robotics/hflow",
+      "sourceLabel": "github.com",
+      "published_at": "2026-08-31T15:02:41Z",
+      "kind": ["robots", "open-source"]
+    },
+    {
+      "id": "almanac-agente-empresa",
+      "tag": "Almanac",
+      "headline": "Almanac, el agente con 'segundo cerebro' que conoce tu empresa",
+      "take": "Le mandás laburo por texto, tiene su propia compu y está logueado a tus herramientas. Te avisa cuando terminó.",
+      "context": "Almanac (respaldado por Y Combinator) se presenta como un agente siempre activo, con su propia computadora y conectado a las herramientas de la empresa. Conecta Slack, GitHub, Gmail y demás para aprender a la gente, los clientes y los proyectos, y arma un wiki que se autoactualiza y lee antes de hacer cualquier tarea. Los ejemplos muestran cosas como filear issues de GitHub desde reportes de Slack o preparar briefs antes de una call.",
+      "editorial": "El take de Posta: la promesa del agente que 'conoce tu empresa' está buenísima, pero el diablo está en los permisos. Un agente logueado a todo es también una superficie de ataque enorme.",
+      "source": "https://usealmanac.com/",
+      "sourceLabel": "usealmanac.com",
+      "published_at": "2026-08-31T15:34:34Z",
+      "kind": ["agentes", "producto"]
+    },
+    {
+      "id": "jeopardy-modelo-local",
+      "tag": "arXiv",
+      "headline": "41 años de Jeopardy! metidos en un solo modelo local y gratis",
+      "take": "Un paper muestra cómo replicar el conocimiento tipo Watson en un modelo local que podés mover y copiar, sin cluster de servidores.",
+      "context": "El paper recuerda que en 2011 el Watson de IBM ganó a los mejores campeones de Jeopardy!, pero su conocimiento vivía en un corpus curado de miles de millones de documentos sobre un cluster de servidores POWER7, congelado y imposible de mover. Los autores muestran que ese tipo de conocimiento consultable se puede meter en un único modelo local y gratuito, funcionando como una 'cápsula del tiempo' de conocimiento humano testeable.",
+      "editorial": "El take de Posta: lo que hace 15 años necesitaba una sala de servidores hoy corre en tu compu. Es el mejor recordatorio de lo rápido que se abarató la inteligencia consultable.",
+      "source": "https://arxiv.org/abs/2608.27459",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-08-31T04:00:00Z",
+      "kind": ["research", "open-source"]
+    }
+  ]
+}

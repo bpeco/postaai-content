@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-05",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 555,
+  "status": "published",
+  "cards": [
+    {
+      "id": "openai-chatgpt-ads",
+      "tag": "OpenAI",
+      "headline": "OpenAI le mete publicidad adentro de ChatGPT",
+      "take": "Llega un formato de aviso visual nuevo dentro del chat, con herramientas de medición para las marcas. ChatGPT empieza a monetizar fuerte.",
+      "context": "OpenAI presentó un nuevo formato de publicidad visual en ChatGPT y amplió sus herramientas de medición, los partnerships de atribución y el control de 'brand suitability' para anunciantes. Es su movida para armar un negocio publicitario arriba del producto.",
+      "editorial": "Era cuestión de tiempo: con cientos de millones de usuarios, el modelo de suscripción solo no alcanza. El take de Posta es que acá se juega la confianza. Si los avisos se mezclan con las respuestas, la línea entre recomendación y chivo se pone finita.",
+      "source": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-10-05T10:00:00Z",
+      "kind": ["negocio", "producto"],
+      "product": "ChatGPT"
+    },
+    {
+      "id": "openai-cultura-seguridad-rota",
+      "tag": "OpenAI",
+      "headline": "Un insider de seguridad banca que la cultura de OpenAI está 'rota'",
+      "take": "Según The Rundown, alguien de adentro del equipo de seguridad calificó la cultura interna como 'rota'. Otra señal de ruido puertas adentro.",
+      "context": "El newsletter The Rundown reporta que una persona del área de seguridad de OpenAI describió la cultura de la empresa como 'rota'. El item no publica la identidad ni el detalle completo del testimonio.",
+      "editorial": "El take de Posta: no es la primera vez que saltan tensiones en el equipo de safety de OpenAI. Mientras la empresa acelera en producto y plata, la pregunta de fondo sigue siendo si la seguridad corre a la misma velocidad.",
+      "source": "https://therundownai.beehiiv.com/p/an-openai-safety-insider-calls-the-culture-broken",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2026-10-05T09:00:00Z",
+      "kind": ["negocio"]
+    },
+    {
+      "id": "diffusion-speculative-sampling",
+      "tag": "arXiv",
+      "headline": "Un truco nuevo para que los modelos de difusión generen más rápido",
+      "take": "Proponen 'speculative sampling' con árboles de borradores para acelerar la generación por difusión sin cambiar el resultado final. Pura optimización de inferencia.",
+      "context": "El paper arma un método de muestreo especulativo que verifica estados de borrador baratos en paralelo mientras preserva la distribución objetivo. Dice mejorar sobre los enfoques tipo Diffusion Greedy Rejection Sampling (D-GRS), que ya repartían mejor el presupuesto de cómputo paralelo usando árboles en vez de una sola cadena.",
+      "editorial": "El take de Posta: nada de fuegos artificiales, pero este tipo de laburo de inferencia es el que termina abaratando lo que corre en producción. Difusión más rápida = más barato generar, y eso al final se nota en el precio.",
+      "source": "https://arxiv.org/abs/2610.02251",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-10-05T04:00:00Z",
+      "kind": ["research", "modelos"]
+    }
+  ]
+}

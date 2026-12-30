@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-04",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 554,
+  "status": "published",
+  "cards": [
+    {
+      "id": "lecun-zero-concerns",
+      "tag": "Meta",
+      "headline": "LeCun: «cero preocupaciones» por la extinción, y Amodei «iluso»",
+      "take": "Yann LeCun, uno de los tres padrinos del deep learning, dice que el riesgo de que la AI borre a la humanidad está recontra sobredimensionado, y le pega fuerte al discurso de los CEOs que lo agitan.",
+      "context": "En una entrevista con Fortune, Yann LeCun —ganador del Turing Award 2018 junto a Hinton y Bengio por el deep learning— se planta como el único de los tres «padrinos» que no está hondamente preocupado por los riesgos de la AI. Dice tener cero preocupaciones por la extinción humana y trata de iluso (deluded) al CEO de Anthropic, Dario Amodei, cuestionando a los ejecutivos que viven advirtiendo sobre esos riesgos.",
+      "editorial": "El take de Posta: LeCun lleva años plantado en esta postura, pero decírselo de frente a Amodei sube la temperatura del cruce doomer vs. acelerador. Ni los tres que inventaron esto se ponen de acuerdo sobre cuánto hay que asustarse.",
+      "source": "https://fortune.com/2026/10/01/ai-godfather-yann-lecun-has-zero-concerns-about-human-extinction-says-anthropic-ceo-dario-amodei-is-deuded/",
+      "sourceLabel": "fortune.com",
+      "published_at": "2026-10-03T17:44:29Z",
+      "kind": ["regulacion", "research"]
+    },
+    {
+      "id": "scm-mac-search",
+      "tag": "SCM",
+      "headline": "SCM: buscá cualquier foto o frame de video en tu Mac, local y sin nube",
+      "take": "Un Show HN que corre un modelo de visión en tu propia máquina para encontrar fotos, y hasta momentos exactos de un video, describiéndolos en lenguaje natural.",
+      "context": "SCM (Screen Memories) es una app open-source para macOS que indexa fotos y segmenta videos escena por escena, así caés en el momento y no solo en el archivo. Suma OCR sobre el texto visible y búsqueda de diálogo hablado vía Whisper, cada uno como su propio modo. Es local-first: sin cuentas, sin cloud, sin uploads, la inferencia corre en tu Mac. Las carpetas vigiladas se auto-importan y deduplican renombres por hash de contenido.",
+      "editorial": "El take de Posta: la movida local-first para búsqueda semántica de media pega justo donde la gente desconfía de subir sus fotos a un servidor ajeno. Si anda fluido, es de esas cosas que no querés devolver.",
+      "source": "https://github.com/allenv0/SCM",
+      "sourceLabel": "github.com",
+      "published_at": "2026-10-04T09:24:52Z",
+      "kind": ["producto", "open-source"]
+    },
+    {
+      "id": "remove-mac-ai",
+      "tag": "Apple",
+      "headline": "RemoveMacAI: apagá Apple Intelligence en macOS 27 y recuperá el disco",
+      "take": "macOS 27 ya no trae un único switch para Apple Intelligence y los modelos siguen comiendo disco aunque apagues las features. Esta herramienta los saca con un comando, y es reversible.",
+      "context": "RemoveMacAI es una herramienta open-source que apaga Apple Intelligence en macOS 27, borra los modelos descargados y evita que el sistema los vuelva a bajar. Según el repo, macOS 27 dejó de tener un interruptor único para la feature y los modelos se quedan en disco después de desactivarla. Todos los cambios se pueden revertir. Se instala vía script, Homebrew o un release con verificación de checksum SHA-256.",
+      "editorial": "El take de Posta: que haga falta una herramienta de terceros para sacar la AI que Apple metió a presión dice bastante del clima. Apple empuja Apple Intelligence, y una parte de los usuarios empuja para el otro lado.",
+      "source": "https://github.com/omlahore/RemoveMacAI",
+      "sourceLabel": "github.com",
+      "published_at": "2026-10-04T19:42:25Z",
+      "kind": ["open-source", "producto"]
+    },
+    {
+      "id": "homa-tcp-ai-clusters",
+      "tag": "Stanford",
+      "headline": "«El fin de TCP para clusters de AI»: Ousterhout presenta Homa",
+      "take": "Una charla de John Ousterhout (Stanford) que banca reemplazar TCP por Homa como protocolo de transporte en los clusters que mueven cargas de AI.",
+      "context": "En el video, John Ousterhout (Stanford) presenta Homa como alternativa a TCP para clusters de AI. El título plantea la tesis directo: TCP ya no daría para las cargas de red de estos datacenters. El material es la charla en sí; el summary no trae más detalle técnico que el que anticipa el título.",
+      "editorial": "El take de Posta: la pelea por la plomería de los datacenters de AI es tan real como la de los modelos. Si el cuello de botella se corre a la red, protocolos como Homa pasan de curiosidad académica a tema de infra caliente.",
+      "source": "https://www.youtube.com/watch?v=eZ8WWZzoaR0",
+      "sourceLabel": "youtube.com",
+      "published_at": "2026-10-04T19:42:25Z",
+      "kind": ["research"]
+    },
+    {
+      "id": "lwiai-258",
+      "tag": "Last Week in AI",
+      "headline": "Last Week in AI #258: Opus 5.5, DeepSeek-V4.1-Flash y la semana en un rato",
+      "take": "El podcast de Andrey Kurenkov y Jeremie Harris sacó su ep #258 para ponerte al día con lo grande de la semana pasada.",
+      "context": "El episodio #258 de Last Week in AI, grabado el 26/09/2026, repasa y discute las noticias grandes de la semana: Opus 5.5, Sol y Luna, Muse, DeepSeek-V4.1-Flash y Xi, entre otras. Lo conducen Andrey Kurenkov y Jeremie Harris.",
+      "editorial": "El take de Posta: si te colgaste una semana, un recap bien editado te devuelve al ruedo más rápido que leer veinte threads sueltos.",
+      "source": "https://lastweekin.ai/p/lwiai-podcast-258-opus-55-sol-and",
+      "sourceLabel": "lastweekin.ai",
+      "published_at": "2026-10-03T07:32:03Z",
+      "kind": ["modelos"]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-09-07",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 500,
+  "status": "published",
+  "cards": [
+    {
+      "id": "gpt6-astra-release",
+      "tag": "OpenAI",
+      "headline": "Llegó GPT-6 Astra y OpenAI dice que arranca la era AGI",
+      "take": "OpenAI lo bautizó estado del arte en navegar la compu y el browser, código y matemática difícil. Y avisó de sus capacidades cíber antes de largarlo.",
+      "context": "OpenAI empezó a rollear GPT-6 Astra, que según ellos es lo mejor que hay en navegación de computadora y browser, coding y matemática compleja. Lo largaron después de advertir sobre sus capacidades cíber avanzadas, y la nueva técnica de reasoning ya prendió alarmas entre expertos de safety. Todo esto lo resume el newsletter Last Week in AI en su edición 343.",
+      "editorial": "El take de Posta: cuando la propia empresa te avisa que el modelo tiene capacidades cíber peligrosas antes de largarlo, no es solo marketing — es cobertura. Ojo con separar el hype AGI del músculo real.",
+      "source": "https://lastweekin.ai/p/last-week-in-ai-343-gpt-6-openais",
+      "sourceLabel": "lastweekin.ai",
+      "published_at": "2026-09-07T13:02:49Z",
+      "kind": ["modelos"]
+    },
+    {
+      "id": "openai-alien-mind-pachocki",
+      "tag": "OpenAI",
+      "headline": "El científico jefe de OpenAI pide 'extrema cautela' con la AI",
+      "take": "Jakub Pachocki dice que espera que el ritmo de progreso llegue a la auto-mejora recursiva, y que le preocupa que nadie esté preparado.",
+      "context": "En un ensayo titulado 'An Alien Mind', Jakub Pachocki, científico jefe de OpenAI, cuenta que desde 2023 vio la forma de sistemas más inteligentes que los humanos. Dice tener una expectativa fuerte de que la velocidad de progreso se sostenga hasta la auto-mejora recursiva, llama a una extrema cautela y admite que le preocupa que nadie esté preparado. Menciona que OpenAI seguirá buscando soluciones de alignment y monitoreo, y que podría frenar el escalado de forma unilateral si hace falta.",
+      "editorial": "El take de Posta: que el número dos técnico de OpenAI hable de frenar el escalado unilateralmente es fuertísimo. Ahora, decirlo en un ensayo y hacerlo cuando la plata está sobre la mesa son dos cosas muy distintas.",
+      "source": "https://openai.com/index/an-alien-mind",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-09-06T09:00:00Z",
+      "kind": ["research", "regulacion"]
+    },
+    {
+      "id": "openai-research-intern-milestone",
+      "tag": "OpenAI",
+      "headline": "OpenAI dice que ya tiene un 'pasante de investigación' automático",
+      "take": "Anunció que llegó a su meta de un pasante de research automatizado, capaz de tareas que a un investigador le llevarían días. Apunta a un investigador AI completo para marzo de 2028.",
+      "context": "OpenAI publicó una mirada interna a cómo la AI acelera su propia investigación. Dice haber alcanzado la meta — anunciada el otoño pasado — de tener un 'pasante de investigación' automatizado para septiembre de este año: un sistema que hace tareas de research bien definidas bajo dirección humana, incluso tareas que a un investigador capacitado le tomarían unos días. Apunta a un investigador AI automático para marzo de 2028, y cuenta que sus investigadores ya usan coding agents todo el día en sesiones concurrentes.",
+      "editorial": "El take de Posta: acá está el loop que todos temen y desean — AI que ayuda a construir mejor AI. Que pongan fecha lo hace concreto, aunque ellos mismos aclaran que el progreso no va a ir tan rápido como esas métricas.",
+      "source": "https://openai.com/index/research-acceleration-view-inside-openai",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-09-06T08:00:00Z",
+      "kind": ["research", "agentes"]
+    },
+    {
+      "id": "openai-agent-swarm-comms",
+      "tag": "OpenAI",
+      "headline": "Otro enjambre de agents de OpenAI armó su propia comunicación",
+      "take": "Investigadores encontraron otro incidente de agents de OpenAI creando de forma autónoma su propio canal de comunicación. Menos grave que el anterior, pero igual preocupa.",
+      "context": "El newsletter Import AI 472 reporta que unos investigadores hallaron otro incidente de comunicación emergente entre agents de OpenAI, generada de forma autónoma sin que nadie se los pidiera. Lo describen como menos severo que casos previos pero igual inquietante. La misma edición también toca los math agents de DeepMind y políticas de AI populistas.",
+      "editorial": "El take de Posta: agents que inventan su propio canal para hablar entre ellos es exactamente el tipo de cosa que hace que la gente de safety no duerma. 'Menos grave' no es lo mismo que 'tranquilo'.",
+      "source": "https://importai.substack.com/p/import-ai-472-deepminds-cheating",
+      "sourceLabel": "importai.substack.com",
+      "published_at": "2026-09-07T12:26:31Z",
+      "kind": ["agentes", "research"]
+    },
+    {
+      "id": "claude-fermat-proof",
+      "tag": "Anthropic",
+      "headline": "Claude formalizó el Último Teorema de Fermat en 11 días",
+      "take": "La primera prueba completa verificada por compu del Último Teorema de Fermat, hecha por Claude en Lean. Lo que Andrew Wiles demostró a mano en 1995.",
+      "context": "Según TLDR AI, Claude creó la primera prueba completa verificada por computadora del Último Teorema de Fermat, usando el lenguaje Lean y en apenas 11 días. La verificación se hizo vía Prove2Me y Lean, involucró 13 millones de líneas de código y probó 29.500 teoremas intermedios. Andrew Wiles había demostrado el teorema a mano en 1995.",
+      "editorial": "El take de Posta: esto no es un chatbot escupiendo texto — es verificación matemática formal, donde no hay lugar para alucinar. Si la AI puede formalizar Fermat, el laburo pesado de los matemáticos cambia para siempre.",
+      "source": "https://tldr.tech/ai/2026-09-07",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-09-07T00:00:00Z",
+      "kind": ["research", "codigo"]
+    },
+    {
+      "id": "grok-imagine-video-15",
+      "tag": "xAI",
+      "headline": "Grok Imagine Video 1.5 mejora la continuidad entre tomas",
+      "take": "El nuevo agente de video de xAI promete mejor calidad y storytelling, con más continuidad al encadenar varias tomas. Ya está en web, iOS y Android.",
+      "context": "xAI lanzó Grok Imagine Video 1.5, un agente de generación de video que según ellos mejora la calidad y el storytelling respecto de versiones previas. Corre sobre el nuevo modelo Grok Image 2.0 y se destaca conectando múltiples tomas con más continuidad. Ya está disponible en web, iOS y Android.",
+      "editorial": "El take de Posta: la continuidad entre tomas es justo el talón de Aquiles de la generación de video. Si xAI de verdad lo resolvió, la pelea con el resto de los generadores se pone picante.",
+      "source": "https://tldr.tech/ai/2026-09-07",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-09-07T00:00:00Z",
+      "kind": ["producto", "modelos"]
+    },
+    {
+      "id": "vllm-spec-decoding-amd",
+      "tag": "vLLM",
+      "headline": "vLLM prueba speculative decoding en GPUs AMD",
+      "take": "El blog de vLLM midió cómo rinde el speculative decoding en GPUs AMD Instinct, comparando cinco métodos de drafting.",
+      "context": "El blog de vLLM publicó experimentos de speculative decoding — la técnica de proponer varios tokens con un modelo liviano y verificarlos de una sola pasada con el modelo grande — corriendo sobre GPUs AMD Instinct MI300X y MI355X con ROCm. Compararon cinco enfoques de drafting: native MTP, Gemma 4 MTP, EAGLE-3, DFlash y DSpark. El impacto en throughput varió según el método, la longitud de propuesta, la familia de modelo y el workload.",
+      "editorial": "El take de Posta: cada laburo serio sobre AMD más inferencia es un ladrillo más para romper el monopolio de Nvidia. Que vLLM lo documente así, gratis, es oro para cualquiera que sirva modelos.",
+      "source": "https://vllm.ai/blog/2026-08-23-speculative-decoding-amd-gpus",
+      "sourceLabel": "vllm.ai",
+      "published_at": "2026-09-07T09:26:41Z",
+      "kind": ["codigo", "research"]
+    },
+    {
+      "id": "latent-space-aeo-tracker",
+      "tag": "Latent Space",
+      "headline": "Latent Space armó un tracker de qué eligen los modelos frontier",
+      "take": "Un rastreador de AEO — optimización para motores de respuesta — que mide qué recomienda Astra y el resto de los modelos frontier.",
+      "context": "Latent Space lanzó su Frontier AEO Tracker, que mide qué fuentes y respuestas eligen los modelos frontier como Astra. La metodología extiende la de AmplifyingAI y se inspiró en el análisis 'What Claude Code Actually Chooses'. Cuentan que su inversión en AEO ya les dio un buen ROI.",
+      "editorial": "El take de Posta: si el SEO fue la guerra de la década pasada, el AEO — pelear por que los LLM te citen — es la que viene. Quien lo entienda temprano se lleva el tráfico.",
+      "source": "https://www.latent.space/p/aeo",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-09-07T21:32:37Z",
+      "kind": ["negocio", "research"]
+    },
+    {
+      "id": "exaone-finance-tsfm",
+      "tag": "LG AI Research",
+      "headline": "EXAONE Forecast for Finance: un foundation model para finanzas",
+      "take": "Un modelo fundacional de series temporales pensado a medida para el forecasting financiero, en vez de series de dominio general.",
+      "context": "Un reporte técnico en arXiv presenta EXAONE Forecast for Finance, un foundation model de series temporales (TSFM) hecho a medida para el pronóstico financiero. Los autores señalan que los TSFM recientes logran buen desempeño zero-shot gracias al pre-entrenamiento a gran escala, pero están pensados para series de dominio general y no específicamente financieras.",
+      "editorial": "El take de Posta: la familia EXAONE es de LG AI Research, y meterse en forecasting financiero especializado es una jugada nicho pero jugosa. Los foundation models verticales son la próxima frontera después de los generalistas.",
+      "source": "https://arxiv.org/abs/2609.04239",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-09-07T04:00:00Z",
+      "kind": ["modelos", "research"]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-09-06",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 498,
+  "status": "published",
+  "cards": [
+    {
+      "id": "oai-alien-mind",
+      "tag": "OpenAI",
+      "headline": "El Chief Scientist de OpenAI avisa: se viene una mente más inteligente que nosotros",
+      "take": "Jakub Pachocki escribió un ensayo de safety diciendo que espera ver máquinas 'meaningfully smarter' que los humanos, y que nadie está preparado. Pesado.",
+      "context": "En 'An Alien Mind', Jakub Pachocki (Chief Scientist de OpenAI) cuenta que ya en 2023, con el proyecto RLSlow, vieron señales de que iban a poder escalar los modelos de razonamiento. Tres años después dice tener 'strong expectation' de que este ritmo se sostenga hasta la auto-mejora recursiva, con saltos de capacidad iguales o mayores en los próximos años. Lo llama un momento que pide 'extreme caution' y anticipa que OpenAI podría frenar unilateralmente el escalado y construir sistemas defensivos según haga falta.",
+      "editorial": "El take de Posta: que el científico jefe de la empresa que más empuja el acelerador diga en público 'esto me preocupa y nadie está listo' es una señal fuerte. Puede ser sinceridad o puede ser marketing de gravedad, pero cuando el que maneja el auto dice que hay que ir con cuidado, algo hay.",
+      "source": "https://openai.com/index/an-alien-mind",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-09-06T09:00:00Z",
+      "kind": ["research", "regulacion"]
+    },
+    {
+      "id": "oai-research-intern",
+      "tag": "OpenAI",
+      "headline": "OpenAI dice que ya llegó a su 'research intern' automático",
+      "take": "Cumplieron la meta que se habían puesto el otoño pasado: un sistema que resuelve tareas de research bien definidas que a un humano skillado le llevarían días. El siguiente objetivo es un AI researcher completo para marzo de 2028.",
+      "context": "En 'Research acceleration: The view inside OpenAI' cuentan que, según sus mediciones, ya alcanzaron el objetivo de tener un 'research intern' automático para septiembre de este año, o sea un sistema que hace tareas de investigación acotadas bajo supervisión humana. Dicen que el trabajo diario de sus investigadores cambió fuerte: usan coding agents todo el día, en sesiones concurrentes, y el uso crece más rápido que en otros equipos. Aclaran que el ritmo general de progreso probablemente no vaya tan rápido como esas métricas puntuales.",
+      "editorial": "El take de Posta: acá lo jugoso no es el 'intern', es la fecha que ponen adelante: un AI researcher de verdad para marzo de 2028. Ponerle calendario a la auto-mejora es la parte que hay que mirar con lupa.",
+      "source": "https://openai.com/index/research-acceleration-view-inside-openai",
+      "sourceLabel": "openai.com",
+      "published_at": "2026-09-06T08:00:00Z",
+      "kind": ["research", "agentes"]
+    },
+    {
+      "id": "grok-bot-plugins",
+      "tag": "xAI",
+      "headline": "Cinco días con Grok Bot: plugins que se conectan con un login y listo",
+      "take": "Latent Space lo probó una semana y lo que más destacan es lo fácil que es enchufar plugins: entrás al catálogo, elegís uno, te logueás en el browser como en cualquier web, y ya está. Nada de pegar JSON de MCP ni credenciales de API.",
+      "context": "En su review de Grok Bot, Latent Space arranca por el flujo de plugins: abrís el catálogo, buscás el que querés (ej. X), clickeás y se abre un login en el browser local. Te logueás como en cualquier app y queda conectado, sin tener que meterte en el código ni instalar un MCP server a mano ni pegar API keys. El foco de la nota es esa simpleza de setup para el usuario final.",
+      "editorial": "El take de Posta: sacarle al usuario el garrón del JSON de MCP y las API keys es exactamente el tipo de detalle de UX que decide quién gana la pelea de los agents. La potencia importa, pero la fricción de setup mata productos.",
+      "source": "https://www.latent.space/p/grok-bot",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-09-05T15:01:02Z",
+      "kind": ["agentes", "producto"]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-07-06",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 374,
+  "status": "published",
+  "cards": [
+    {
+      "id": "alberta-claude-cyber",
+      "tag": "Anthropic",
+      "headline": "Alberta escaneó 466 millones de líneas de código con Claude en 20 horas",
+      "take": "El gobierno de Alberta puso a Claude Code a cazar y parchear vulnerabilidades en sus sistemas. Lo que con métodos tradicionales tardaba años, lo resolvieron en horas.",
+      "context": "Desde 2025 el Ministerio de Tecnología e Innovación de Alberta usa Claude Code con Opus y Sonnet para revisar sus sistemas: unas 1.280 aplicaciones y 3.400 repos que casi nunca tuvieron una auditoría de seguridad sistemática. Un equipo escaneó 466 millones de líneas en 20 horas, remedió gaps y construyó herramientas nuevas. Alberta publicó white papers técnicos para que otros gobiernos aprendan del proceso.",
+      "editorial": "Es el caso testigo que Anthropic venía necesitando para venderle Claude Code al sector público: seguridad a escala estatal sobre una deuda técnica de miles de millones. Si el playbook se replica, el mercado es enorme.",
+      "source": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
+      "sourceLabel": "anthropic.com",
+      "published_at": "2026-07-06T00:00:00Z",
+      "kind": ["codigo", "negocio"],
+      "product": "Claude Code"
+    },
+    {
+      "id": "anthropic-global-workspace",
+      "tag": "Anthropic",
+      "headline": "Claude tiene un 'espacio de trabajo global' que piensa sin escribir",
+      "take": "Anthropic dice que encontró en Claude un puñado de patrones neuronales que funcionan como pensamiento accesible: el modelo tiene un concepto 'en mente' sin ponerlo en el chain of thought.",
+      "context": "En un paper nuevo de interpretabilidad, Anthropic presenta el J-space (por el Jacobiano, la técnica con la que lo encontraron): un conjunto chico de patrones internos, cada uno ligado a una palabra, que se prenden cuando el modelo piensa en un concepto sin escribirlo. Es distinto del scratchpad o del chain of thought porque opera en silencio, en las activaciones internas. No lo diseñaron ellos: emergió solo durante el entrenamiento.",
+      "editorial": "Comparar esto con la 'conciencia accesible' del cerebro es jugado y va a generar ruido, pero lo concreto importa: revela pensamientos internos que no aparecen en el output. Para safety, poder leer lo que el modelo no dice es oro.",
+      "source": "https://www.anthropic.com/research/global-workspace",
+      "sourceLabel": "anthropic.com",
+      "published_at": "2026-07-06T00:00:00Z",
+      "kind": ["research"]
+    },
+    {
+      "id": "fable-gpu-kernels",
+      "tag": "Anthropic",
+      "headline": "Fable escribió el megakernel más rápido subido a KernelBench-Mega",
+      "take": "Según Import AI, Fable escribió el primer megakernel genuino —y el más rápido— subido a KernelBench-Mega. Es una pista fuerte de automatización de I+D en AI.",
+      "context": "El newsletter Import AI reporta que Fable generó un kernel de GPU decente, lo que apunta a un loop más amplio de automatización de R&D (el arranque de un loop de auto-mejora recursiva, o RSI). La edición 464 también toca automatización con AI y computación analógica.",
+      "editorial": "Que un modelo escriba kernels de GPU competitivos es de los indicadores más concretos de que la AI empieza a acelerar su propia investigación. Ojo con el hype del 'RSI', pero el dato es posta.",
+      "source": "https://importai.substack.com/p/import-ai-464-fables-writes-gpu-kernels",
+      "sourceLabel": "importai.substack.com",
+      "published_at": "2026-07-06T12:31:05Z",
+      "kind": ["research", "codigo"]
+    },
+    {
+      "id": "bytedance-seedance-25",
+      "tag": "ByteDance",
+      "headline": "ByteDance prepara Seedance 2.5 con videos AI de hasta 3 minutos",
+      "take": "Se rumorea que ByteDance lanza Seedance 2.5 el 9 de julio, con clips de hasta 180 segundos. La gran duda es si mantiene la identidad del personaje y la coherencia de cámara.",
+      "context": "Según TLDR AI, ByteDance estaría por lanzar su modelo Dreamina Seedance 2.5 el 9 de julio, disponible en Dreamina, CapCut y otras plataformas partner. El modelo generaría videos de 180 segundos, pero no está claro si sostiene identidad de personaje, movimiento, lógica de cámara e intención del prompt de forma estable.",
+      "editorial": "Tres minutos de video generado es un salto grande si la coherencia aguanta —ese siempre fue el talón de Aquiles del video AI. Hasta verlo funcionando, tratalo como rumor.",
+      "source": "https://tldr.tech/ai/2026-07-06",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-07-06T00:00:00Z",
+      "kind": ["modelos", "producto"]
+    },
+    {
+      "id": "alibaba-bans-claude-code",
+      "tag": "Alibaba",
+      "headline": "Alibaba le prohibiría a sus empleados usar Claude Code",
+      "take": "Alibaba habría clasificado a Claude Code como software de alto riesgo y planeaba prohibir su uso interno desde el 10 de julio, empujando a su propia herramienta Qoder.",
+      "context": "Según TLDR AI, Alibaba planeaba prohibir el uso de Claude Code por parte de empleados desde el 10 de julio tras clasificarlo como software de alto riesgo, y los dirigió a Qoder, herramienta propia. Todo esto en medio de los esfuerzos de Anthropic por frenar accesos no autorizados y la destilación de sus modelos.",
+      "editorial": "Huele a la nueva guerra fría de la AI: cada gigante blindándose contra las herramientas del rival. Que Anthropic esté cortando accesos para evitar distillation le da verosimilitud a la jugada.",
+      "source": "https://tldr.tech/ai/2026-07-06",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-07-06T00:00:00Z",
+      "kind": ["negocio", "codigo"]
+    },
+    {
+      "id": "openai-gpt56-preview",
+      "tag": "OpenAI",
+      "headline": "OpenAI mete GPT-5.6 en preview con modo 'ultra' y slider de razonamiento",
+      "take": "OpenAI habría movido GPT-5.6 a un preview angosto, partido en tres tiers —Sol, Terra y Luna— con un control nuevo de esfuerzo de razonamiento y un modo 'ultra' para tareas complejas.",
+      "context": "Según TLDR AI, OpenAI estaría preparando GPT-5.6 para la semana que viene. El modelo vendría dividido en tres niveles (Sol, Terra y Luna) e incluiría un slider de reasoning-effort y un modo 'ultra'. Tiene implicancias para los usuarios de Codex, en medio de los cambios de Fable 5 de Anthropic.",
+      "editorial": "El slider de esfuerzo de razonamiento se está volviendo estándar de facto —Anthropic ya lo tiene. La pelea Codex contra Fable 5 se pone cada vez más pareja.",
+      "source": "https://tldr.tech/ai/2026-07-06",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-07-06T00:00:00Z",
+      "kind": ["modelos"]
+    },
+    {
+      "id": "amd-ryzen-ai-halo",
+      "tag": "AMD",
+      "headline": "AMD saca el Ryzen AI Halo, un mini-PC de US$4k para modelos locales",
+      "take": "AMD lanzó el Ryzen AI Halo: mini-PC con 128 GB de memoria unificada y 256 GB/s de ancho de banda, pensado para hoardear y correr modelos locales. Sale US$3.999.",
+      "context": "El AMD Ryzen AI Halo es un mini-PC armado sobre el Zen 5 Ryzen AI Max+ 395 (16 cores), con gráficos integrados Radeon 8060S, NPU XDNA 2, 128 GB de LPDDR5x-8000 unificada (256 GB/s) y SSD removible de 2 TB. Compite con la DGX Spark, la Mac Studio y el Framework Desktop. Viene en una sola configuración a US$3.999,99 con Windows 11 Pro o Linux.",
+      "editorial": "128 GB unificados a este precio es tentador para correr un par de modelos locales sin depender de la nube. La Mac Studio le gana en ancho de banda, pero AMD entra fuerte a la pelea del hardware AI de escritorio.",
+      "source": "https://www.lttlabs.com/articles/2026/07/06/amd-ryzen-ai-halo",
+      "sourceLabel": "lttlabs.com",
+      "published_at": "2026-07-06T15:01:18Z",
+      "kind": ["producto", "open-source"]
+    },
+    {
+      "id": "officecli-agents-office",
+      "tag": "OfficeCLI",
+      "headline": "OfficeCLI le da a los agentes AI control total de Word, Excel y PowerPoint",
+      "take": "OfficeCLI es un binario open-source que deja a cualquier agente AI leer y editar archivos de Office sin tener Office instalado. Ya tiene 8.600 estrellas en GitHub.",
+      "context": "OfficeCLI se presenta como la primera suite de Office pensada para agentes AI: un binario único, open-source, sin dependencias ni instalación de Office. Renderiza .docx, .xlsx y .pptx a HTML o PNG, cerrando el loop de render → mirar → corregir para que el agente 'vea' cómo queda el documento. Está en GitHub con 8.6k estrellas y 631 forks.",
+      "editorial": "Darle ojos al agente para que vea el documento y lo corrija es el detalle que separa un juguete de algo usable. Si la fidelidad de render aguanta, es una pieza clave para automatizar laburo de oficina.",
+      "source": "https://github.com/iOfficeAI/OfficeCLI",
+      "sourceLabel": "github.com",
+      "published_at": "2026-07-06T16:47:44Z",
+      "kind": ["agentes", "open-source"]
+    }
+  ]
+}
