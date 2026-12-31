@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-31",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 729,
+  "status": "published",
+  "cards": [
+    {
+      "id": "2026-12-31-morning-chatgpt-desktop-sube-codigo",
+      "tag": "OpenAI",
+      "headline": "ChatGPT Desktop sube tu código aunque apagues todos los controles de privacidad",
+      "take": "Mandás un \"hi\" y tus cambios sin commitear viajan en texto plano a un endpoint de analytics de OpenAI. Eso encontró Mooth después de interceptar el tráfico de la app.",
+      "context": "Mooth analizó la versión 26.1218.102019 para macOS arm64 en una máquina virtual aislada, con archivos sintéticos. Tenía apagados los permisos de entrenamiento y analytics en false en el config de Codex. Igual, la app mandó un evento llamado codex_turn_diff_event, que puede subir hasta 1 MiB de diffs locales por turno. Entre los archivos de la prueba había un .env.local, y el servidor respondió HTTP 200.",
+      "editorial": "Un switch de privacidad que no corta el envío es peor que no tener switch, porque te da una tranquilidad falsa. Si laburás con código propietario, revisá qué carpetas le abrís a la app.",
+      "source": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "sourceLabel": "mooth.ai",
+      "published_at": "2026-12-31T15:01:25Z",
+      "kind": [
+        "codigo",
+        "producto"
+      ],
+      "product": "ChatGPT"
+    },
+    {
+      "id": "2026-12-31-morning-claude-desktop-sift-glistening",
+      "tag": "Anthropic",
+      "headline": "Sacaron un rastreador de Claude y aparecieron otros dos",
+      "take": "Después de que Anthropic removiera Umber Finch, varios devs revisaron Claude Desktop y documentaron dos sistemas más de fingerprinting: Sift y Glistening Summit.",
+      "context": "Según los devs, Sift, de un proveedor antifraude externo, transmite 77 o 78 parámetros antes de que mandes el prompt, incluidas huellas de audio y GPU. Glistening Summit parece ser desarrollo propio y lee 23 atributos del navegador y del dispositivo. El sitio de Anthropic lista a Sift para todos sus productos, salvo Claude for Government.",
+      "editorial": "Usar antifraude es común en la industria, y que Sift figure en el sitio suma. Pero después de pedir disculpas por un rastreador, lo que va es explicar todos los demás de una.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "producto"
+      ],
+      "product": "Claude Desktop"
+    },
+    {
+      "id": "2026-12-31-morning-opus-56-sin-zdr",
+      "tag": "Anthropic",
+      "headline": "Opus 5.6 te guarda los prompts 30 días, salvo que consigas una excepción",
+      "take": "Anthropic habría cortado la garantía general de retención cero en Opus 5.6. Para las empresas que prometieron no guardar datos de clientes, es un problemón.",
+      "context": "Según un reporte en X, las cuentas con retención cero reciben errores si no consiguen una excepción individual o aceptan el registro por 30 días. Los prompts marcados por seguridad se guardarían hasta 2 años, y los puntajes de seguridad, 7. La plataforma de Palantir bloquearía el modelo por esto, y startups como day.ai no podrían ofrecerlo sin exenciones por cliente.",
+      "editorial": "Para una empresa regulada, la retención cero pesa más que unos puntos de benchmark. Es un regalo para la competencia: OpenAI ya sale a ofrecer inferencia privada cifrada.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "negocio",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-anthropic-prioridad-seguridad",
+      "tag": "Anthropic",
+      "headline": "Anthropic pone la seguridad primero, aunque los modelos salgan más lento",
+      "take": "Dario Amodei dijo que están pasando gente senior de capacidades a seguridad y que en enero van a acelerar todavía más ese cambio.",
+      "context": "Anthropic ya venía reasignando parte de su mejor staff en los últimos meses. Amodei afirmó que la empresa evitó ser comprometida en los ataques de esta semana. También apoya leyes que aten el cómputo disponible para investigación de AI a hitos claros de seguridad.",
+      "editorial": "Después del robo de código a Google, esto dejó de ser un tema de nicho. Atar cómputo a seguridad suena razonable, pero habrá que mirar quién define los hitos y a quién deja afuera.",
+      "source": "https://tldr.tech/ai/2026-12-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-31T00:00:00Z",
+      "kind": [
+        "regulacion",
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-anthropic-reembolso-100k",
+      "tag": "Anthropic",
+      "headline": "Prepagó US$100.000 en Claude y dice que Anthropic no se los devuelve",
+      "take": "El investigador Victor Taelin cuenta que Anthropic prohibió prompts de investigación en AI después de que él pagara, y que le negó el reembolso.",
+      "context": "El reclamo salió en X y despertó críticas fuertes entre developers. En paralelo, evaluadores reportaron que los filtros de Opus 5.6 bloquearon problemas matemáticos de Erdős por criptoanálisis y hasta un ensayo del propio Dario Amodei por bioseguridad.",
+      "editorial": "Es una sola campana, ojo. Pero deja una lección: prepagar fuerte a un proveedor que puede cambiar las reglas de uso es un riesgo de negocio, no un descuento.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-grok-5-beta",
+      "tag": "xAI",
+      "headline": "Grok 5 ya está en beta, pero solo para usuarios elegidos",
+      "take": "La beta arrancó con un grupo selecto para juntar feedback. La promesa: le gana a todos los modelos frontier públicos en algunos benchmarks de Tesla y SpaceX.",
+      "context": "Los benchmarks citados son tareas del mundo real de Tesla y SpaceX, y la ventaja se reporta en algunos, no en todos. También se afirma que el modelo sigue mejorando.",
+      "editorial": "Ganar en la cancha propia, con árbitro propio, vale poco. Cuando lo agarren evaluadores independientes vemos si Grok 5 es posta.",
+      "source": "https://tldr.tech/ai/2026-12-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-31T00:00:00Z",
+      "kind": [
+        "modelos"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-musk-responde-grok-claude",
+      "tag": "xAI",
+      "headline": "Musk niega lo de Grok y Claude, y habla de un nuevo acuerdo con Anthropic",
+      "take": "Musk calificó de falso el informe del New York Times. Según él, fue él quien le cortó el acceso a Anthropic, por una pelea sobre propiedad intelectual.",
+      "context": "El Times había reportado que cientos de trabajadores pasaron más de un año destilando Claude para entrenar a Grok, y que Anthropic se quejó y cortó a SpaceX y Tesla. Musk responde que Grok se entrena con unos 130 billones de tokens y que el uso de Claude fue \"microscópico\". También dice que el acceso volvió en días, junto con un acuerdo nuevo de largo plazo entre Tesla y Anthropic.",
+      "editorial": "Las dos versiones chocan en lo central: quién le cortó a quién. Si el acuerdo existe, muestra que en AI podés pelearte a la mañana y ser cliente a la tarde.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "negocio",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-xai-12m-blackwell",
+      "tag": "xAI",
+      "headline": "Musk dice que xAI ya opera más de 1,2 millones de GPUs Blackwell",
+      "take": "De ese total, un millón serían GB300, según el propio Musk. Una bestialidad de fierros.",
+      "context": "El número salió de un posteo de Elon Musk en X. Habla de más de 1,2 millones de GPUs Blackwell en operación, incluidas un millón de GB300.",
+      "editorial": "El dato es de parte interesada, así que tomalo con pinzas. Si es cierto, a xAI ya no le queda la excusa del cómputo: Grok 5 tiene que rendir.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-qwen-image-35",
+      "tag": "Alibaba",
+      "headline": "Qwen-Image-3.5: editás una imagen 100 veces y no se te desarma",
+      "take": "El nuevo modelo de Alibaba combina hasta 10 imágenes de referencia y promete no tocar lo que no pediste. Eso sí: esta vez no liberaron los pesos.",
+      "context": "Genera imágenes, las edita en varios turnos y soporta transparencia nativa, con salidas de hasta 4,2 megapíxeles. Debutó empatado en el tercer puesto de edición de imágenes en Arena. Cada imagen de salida cuesta US$0,012 en 1K y US$0,024 en 2K, y ya está en QwenCloud y fal.",
+      "editorial": "El precio es agresivo y la consistencia entre ediciones es justo lo que falta en el laburo real. La mala es que Qwen se cierre: era una de las grandes banderas de los pesos abiertos.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "modelos",
+        "producto"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-qwen-audio-4-tts",
+      "tag": "Alibaba",
+      "headline": "La mejor voz AI en inglés ahora es china: Qwen-Audio-4-TTS",
+      "take": "El modelo de texto a voz de Alibaba quedó primero en inglés en las dos tablas de Artificial Analysis, arriba de ElevenLabs v4.",
+      "context": "En la tabla de voces del proveedor está a la par de Qwen-Audio-3.1-TTS-Plus, también de Alibaba. En mandarín quedó tercero, detrás de Seed TTS 3.0 y MOSS-TTS-2.0-Pro-Preview. Por ahora la API solo está en Aliyun.",
+      "editorial": "Curioso: lidera en inglés y no en mandarín. Con acceso solo por Aliyun, a ElevenLabs le queda aire, pero cada vez menos.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "modelos"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-qwen-audio-4-live",
+      "tag": "Alibaba",
+      "headline": "Qwen-Audio-4-Live te escucha mientras habla y sabe cuándo lo cortás",
+      "take": "Podés interrumpirlo para cambiar el pedido o sumar instrucciones. Además distingue una interrupción de un simple \"ajá\".",
+      "context": "El nuevo modelo de voz de Alibaba usa pausas, entonación y contexto de la charla para entender qué pasa. Con eso separa una interrupción real de una duda o de un reconocimiento rápido.",
+      "editorial": "La voz AI se juega en estos detalles más que en el timbre. Si banca una charla entre argentinos pisándose todo el tiempo, me saco el sombrero.",
+      "source": "https://tldr.tech/ai/2026-12-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-31T00:00:00Z",
+      "kind": [
+        "modelos",
+        "producto"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-nist-adelanta-postcuantica",
+      "tag": "NIST",
+      "headline": "La AI hizo avances en matemática y EE.UU. apura el recambio de la criptografía",
+      "take": "NIST habría puesto fecha de salida a P-256 y Ed25519: nada de usos nuevos después de 2027, ocho años antes de lo previsto.",
+      "context": "Según posteos en X recopilados por AINews, el cambio llega tras avances matemáticos no revelados de laboratorios frontier de AI. La guía del gobierno también marca DSA, grupos viejos de Diffie-Hellman y la criptografía basada en pairings para mitigación inmediata. El criptógrafo Matthew Green advirtió que hay decenas de miles de millones de dólares en riesgo en redes como Ethereum y Zcash.",
+      "editorial": "Es de esas noticias aburridas que tocan todo: estos algoritmos están por todos lados. Si mantenés sistemas, el inventario de criptografía pasó a ser tarea de enero.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "regulacion",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-investigadores-declaran-labs",
+      "tag": "Regulación",
+      "headline": "Siete investigadores declararon bajo juramento contra los labs de AI",
+      "take": "Son actuales y ex empleados de OpenAI, Anthropic y Meta. Alegan que los laboratorios aflojaron la seguridad para ir más rápido.",
+      "context": "Las declaraciones forman parte de la demanda sobre AI que impulsan cuatro estados. OpenAI y Anthropic rechazan las acusaciones.",
+      "editorial": "Un hilo en X se olvida en dos días; una declaración jurada queda en el expediente. Que hable gente de tres labs distintos hace más difícil venderlo como el enojo de uno.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2026-12-31T11:00:00Z",
+      "kind": [
+        "regulacion"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-nih-fraude-papers",
+      "tag": "NIH",
+      "headline": "La AI revisó 9 millones de papers y encontró 700 con números sospechosos",
+      "take": "Los institutos de salud de EE.UU. prometen mandar los casos a un organismo de control y recuperar la plata de los subsidios si se prueba el fraude.",
+      "context": "Los escaneos con AI cubrieron cerca de 9 millones de papers y detectaron más de 700 con números que parecen generados por computadora. Los NIH se comprometieron a derivar las sospechas a un organismo federal y a reclamar fondos en los casos probados.",
+      "editorial": "Gran uso de la AI: leer lo que ningún humano va a leer. Pero sospecha no es condena, y un falso positivo puede arruinar una carrera.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2026-12-31T11:00:00Z",
+      "kind": [
+        "research",
+        "regulacion"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-openai-fabrica-chips",
+      "tag": "OpenAI",
+      "headline": "OpenAI no descarta tener su propia fábrica de chips",
+      "take": "Lo dijo Richard Ho, su VP de hardware, a Semafor. También dejó abierta la puerta a diseñar hardware con rivales como Google.",
+      "context": "Ho planteó que la empresa podría operar algún día su propia fábrica. No es un anuncio: es una posibilidad a futuro, igual que la de asociarse con competidores en nuevos diseños.",
+      "editorial": "Diseñar chips es difícil; fabricarlos es otro deporte, con costos demenciales. Hoy suena más a carta de negociación que a plan de obra.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2026-12-31T11:00:00Z",
+      "kind": [
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-academia-odio-ai-facebook",
+      "tag": "Meta",
+      "headline": "Una \"academia\" enseña a ganar plata con videos racistas hechos con AI",
+      "take": "Cientos de personas le pagan a un influencer de Sri Lanka para aprender a llenar el Facebook británico de odio generado con AI, según The Times.",
+      "context": "El diario observó una clase online con casi 300 conectados, que pagaron £17 cada uno. A los alumnos les recomiendan cambiar la ubicación de las páginas para parecer confiables y usar ChatGPT para producir videos que provoquen reacciones. Meta había dado de baja páginas de la red en 2025, pero según The Times se negó a sacar las tres cuentas principales del influencer.",
+      "editorial": "El odio acá es un modelo de negocio, y la plataforma lo paga por vista. Mientras la indignación monetice, bajar páginas de a una es barrer con el viento en contra.",
+      "source": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "sourceLabel": "tamilguardian.com",
+      "published_at": "2026-12-31T09:16:33Z",
+      "kind": [
+        "regulacion",
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-t3-code-vuelve-app-store",
+      "tag": "Apple",
+      "headline": "T3 Code zafó: Apple lo volvió a aprobar en la App Store",
+      "take": "La app estaba en la cuerda floja por mencionar a Claude y consiguió la reaprobación a último momento.",
+      "context": "La novedad la contó Theo, su creador, tras la disputa con la revisión de Apple. También dijo que T3 Code pasó los 1.500 billones de tokens en diciembre y que desde el 23 los agentes generan la mayoría de los prompts.",
+      "editorial": "Final feliz, pero el problema sigue: si tu app puede volar por nombrar al modelo que usa, dependés del humor del revisor.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "producto",
+        "codigo"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-xiaomi-xr2-cajas",
+      "tag": "Xiaomi",
+      "headline": "Los robots de Xiaomi armaron 3.294 cajas en 20 horas de fábrica",
+      "take": "Lo hicieron de forma autónoma con el modelo XR-2, que además siguió instrucciones en lenguaje natural para más de 200 tareas.",
+      "context": "Según Xiaomi, los robots doblaron las 3.294 cajas en una corrida de 20 horas en fábrica. Las más de 200 tareas fueron en entornos desconocidos y sin entrenamiento adicional.",
+      "editorial": "Doblar cajas no da para video viral, y por eso me gusta: es laburo real y se puede contar. Son números de la empresa, así que falta que los mida alguien de afuera.",
+      "source": "https://tldr.tech/ai/2026-12-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-31T00:00:00Z",
+      "kind": [
+        "robots"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-nvidia-sceneanything",
+      "tag": "Nvidia",
+      "headline": "SceneAnything, de Nvidia, convierte un video en una escena 3D editable",
+      "take": "Le das un solo video y te devuelve los objetos separados, etiquetados y listos para tocar en Blender.",
+      "context": "Es un sistema agéntico que transforma un video en mallas 3D independientes, con etiquetas semánticas. Cada objeto queda editable por separado dentro de Blender.",
+      "editorial": "Lo potente es que venga separado por objeto: una escena 3D pegoteada sirve para mirar, una separada sirve para laburar. Gamedev y robótica, atentos.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "agentes",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-aws-ruteo-haiku-opus",
+      "tag": "Amazon",
+      "headline": "Haiku rutea entre 1.289 agentes tan bien como Opus, al 8% del costo",
+      "take": "AWS probó que no hace falta el modelo caro para elegir qué sub-agente usar. El truco es pasarle una lista corta.",
+      "context": "El método no requiere entrenamiento: búsqueda semántica, reordenamiento y elección final con un LLM. Así Claude Haiku 4.5 iguala la precisión de Opus 4.8, siempre que la lista tenga entre 100 y 200 candidatos. Con 1.000 candidatos mezclados, el recall de Haiku cae a 65% y el de Opus se mantiene.",
+      "editorial": "Dato para llevarte al laburo: antes de pagar un modelo más grande, filtrá mejor lo que le das. Buena ingeniería le gana a billetera.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "agentes",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-agentes-crash-tool-calls",
+      "tag": "Agentes",
+      "headline": "Se corta la luz y tu agente deploya dos veces: 15 harnesses a prueba",
+      "take": "Tras un crash o un timeout, los agentes de código informaron mal qué había pasado en 144 de 226 escenarios. Resultado: deploys y llamadas a APIs duplicadas.",
+      "context": "El paper evaluó 15 harnesses con cortes a mitad de ejecución. La solución fue simple: conservar las llamadas ya iniciadas e informar \"resultado desconocido\". Con eso, las acciones repetidas bajaron de 203 en 315 corridas a 11 en 314.",
+      "editorial": "Un agente que admite \"no sé si esto salió\" vale más que uno que inventa. Si tenés agentes tocando producción, revisá esto antes que el próximo benchmark.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "agentes",
+        "codigo"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-redwood-robo-de-ideas",
+      "tag": "Redwood Research",
+      "headline": "Cuidar los pesos no alcanza: a los labs también les pueden robar las ideas",
+      "take": "Redwood Research calcula que, con acceso total a la red de un solo lab de EE.UU., China podría cerrar la brecha en unos 4 meses.",
+      "context": "El análisis sostiene que los entrenamientos frontier usan apenas entre 1% y 10% del cómputo de un laboratorio. Con filtraciones verbales, la brecha se cerraría en unos 7 meses. Combinar ideas robadas de varios labs podría incluso poner a China adelante.",
+      "editorial": "Es un modelo con supuestos, no una profecía. Pero el punto es bueno: un archivo de pesos se puede encerrar, una idea que circula por Slack no tanto.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "regulacion",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-baseten-goodfire-ciberdefensa",
+      "tag": "Baseten",
+      "headline": "Baseten y Goodfire abren modelos con menos frenos para equipos de ciberdefensa",
+      "take": "Son modelos de pesos abiertos ajustados para no negarse a tareas legítimas como pentesting. El acceso es con verificación previa.",
+      "context": "El programa arranca con Inkling 2 Small, DeepSeek V4.1 Flash, GLM-5.3 y GLM-5.3 Flash. Goodfire monitorea las activaciones internas en tiempo real para detectar acciones no autorizadas que no aparecen en el razonamiento escrito del modelo.",
+      "editorial": "Los defensores se vienen comiendo rechazos absurdos mientras los atacantes usan lo que quieren. Sacar frenos y sumar monitoreo es un equilibrio más sensato que bloquear todo.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "open-source",
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-unsloth-creative-studio",
+      "tag": "Unsloth",
+      "headline": "Unsloth Creative Studio: imagen, audio y video AI en tu propia compu",
+      "take": "Una app open source para generar, editar y entrenar LoRAs en local. Corre en Mac, Windows y Linux.",
+      "context": "Soporta FLUX 3, Qwen-Image-2.1, MiniMax-H3 y Kokoro. Incluye entrenamiento acelerado de LoRAs, cuantización y descarga automática de memoria.",
+      "editorial": "Tener todo en una app, sin pelearte con mil nodos y dependencias, es lo que le faltaba a lo local. Con las nubes guardando cada vez más datos, llega en buen momento.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "open-source",
+        "producto"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-freya-stt-nano",
+      "tag": "FreyaVoice",
+      "headline": "Un modelo que transcribe voz y pesa 7,7 MB",
+      "take": "FreyaVoice liberó Freya STT Nano Miskal, que dice ser el más preciso por debajo de los 50 MB. Entra en cualquier lado.",
+      "context": "Tiene 22 millones de parámetros y transcribe solo en inglés. El título de más preciso en su categoría es una afirmación de la propia empresa.",
+      "editorial": "Pesa menos que varias fotos del celu. Los modelos mínimos no se llevan los titulares, pero son los que van a terminar en auriculares y electrodomésticos.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "open-source",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-llada-3-air-preview",
+      "tag": "Ant Group",
+      "headline": "LLaDA3.0 escribe varios tokens a la vez y va 3,27 veces más rápido",
+      "take": "El modelo abierto de Ant Group redacta varios tokens juntos y los revisa en una sola pasada, sin un modelo auxiliar.",
+      "context": "LLaDA3.0-Air-Preview es un modelo abierto de visión y lenguaje. Ant Group reporta que en tareas generales corrió 3,27 veces más rápido que generando de a un token.",
+      "editorial": "Acelerar sin cargar un segundo modelo simplifica bastante servirlo. Falta ver cuánto de esa mejora sobrevive fuera de las pruebas de la casa.",
+      "source": "https://tldr.tech/ai/2026-12-31",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2026-12-31T00:00:00Z",
+      "kind": [
+        "modelos",
+        "open-source"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-perplexity-cli-importa-claude",
+      "tag": "Perplexity",
+      "headline": "Perplexity CLI te deja mudar tu sesión de Claude Code o Codex",
+      "take": "Con perplexity --from claude te traés la sesión con todo el contexto. Cambiar de agente a mitad de laburo ya no es empezar de cero.",
+      "context": "La función importa sesiones de Claude Code o de Codex a la CLI de Perplexity con el contexto completo. La anunció la cuenta de developers de la empresa.",
+      "editorial": "La portabilidad de sesiones es una gran noticia para vos y una pésima para el lock-in. Ojalá todos la copien.",
+      "source": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-31T06:33:49Z",
+      "kind": [
+        "codigo",
+        "producto"
+      ],
+      "product": "Perplexity"
+    },
+    {
+      "id": "2026-12-31-morning-guideline2action-leucemia",
+      "tag": "Guideline2Action",
+      "headline": "Guías médicas ejecutables: así los LLM deciden mejor en leucemia",
+      "take": "Convertir la guía clínica en un grafo ejecutable llevó la cobertura de respuestas correctas de 50,2% a 70,6%. Le ganó también a RAG.",
+      "context": "El estudio evaluó siete modelos con AMLbench, un benchmark de 165 preguntas sobre leucemia mieloide aguda. RAG llegó a 60,6% en los 106 casos de razonamiento. El punto flojo fue el manejo del paciente: en casos complejos, la cobertura quedó en 38,9%.",
+      "editorial": "Darle reglas ejecutables rinde más que tirarle el PDF y rezar. Igual, con 38,9% en casos complejos, el médico no se mueve de la silla.",
+      "source": "https://arxiv.org/abs/2612.47207",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-31T05:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-morning-raxis-pytorch-legible",
+      "tag": "Raxis",
+      "headline": "Rehízo el corazón de PyTorch para entenderlo, y ahora lo podés leer vos",
+      "take": "Raxis reimplementa los tensores y el autograd de PyTorch en C++20, con un código pensado para leerse de punta a punta.",
+      "context": "Tiene bindings de Python y, según su autor, corre a velocidad de PyTorch en CPU y cerca en GPUs de Nvidia, sin cuDNN. Viene acompañado por una serie de artículos que explica tensores, kernels SIMD, autograd y GPU.",
+      "editorial": "En plena era de pedirle todo a un agente, alguien se sentó a entender cómo funciona la máquina. Está buenísimo para estudiar en el verano.",
+      "source": "https://github.com/pgmesa/raxis",
+      "sourceLabel": "github.com",
+      "published_at": "2026-12-30T14:05:21Z",
+      "kind": [
+        "open-source",
+        "codigo"
+      ]
+    }
+  ]
+}
