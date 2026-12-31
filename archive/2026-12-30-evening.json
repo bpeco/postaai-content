@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-30",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 728,
+  "status": "published",
+  "cards": [
+    {
+      "id": "2026-12-30-evening-spacex-anthropic-grok",
+      "tag": "xAI",
+      "headline": "SpaceX usó AI de Anthropic para entrenar a Grok",
+      "take": "El modelo de Musk habría aprendido con ayuda de la competencia. Lo cuenta el New York Times y ya prendió fuego Hacker News.",
+      "context": "Según el New York Times, SpaceX usó AI de Anthropic para entrenar a Grok. La nota salió el 30 de diciembre de 2026 y juntó más de 360 comentarios en Hacker News.",
+      "editorial": "Entrenar un modelo con ayuda de otro es de los temas más picantes de la industria, y que aparezca Grok en el medio lo hace todavía más jugoso. Si tu rival te sirve para entrenar, venderte como la alternativa se te complica bastante.",
+      "source": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "sourceLabel": "nytimes.com",
+      "published_at": "2026-12-30T18:09:34Z",
+      "kind": [
+        "modelos",
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-30-evening-commure-agentes-seguros",
+      "tag": "Commure",
+      "headline": "Agente contra agente: la AI ya pelea con las aseguradoras por los médicos",
+      "take": "Los agentes de Commure escriben y mandan cerca del 70% de las apelaciones a seguros médicos en Estados Unidos. Y cuando llaman por teléfono, del otro lado puede atender otra AI.",
+      "context": "Lo contó Dhruv Parthasarathy, cofundador y CTO de Commure, en una entrevista. Sus agentes también hacen cerca del 90% del laburo de entrar a los portales de las aseguradoras para seguir los reclamos. Incluso en consultorios bien manejados, entre el 15 y el 20% de los reclamos vuelve rechazado en el primer intento. Algunas aseguradoras prohíben los bots por contrato y pueden dar de baja al consultorio que los use para llamarlas.",
+      "editorial": "Dos bots discutiendo una factura médica es el futuro más burocrático posible. Posta que lo más valioso no es automatizar la pelea, sino presentar bien el reclamo de entrada para no tener que pelear.",
+      "source": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "sourceLabel": "latent.space",
+      "published_at": "2026-12-30T22:45:31Z",
+      "kind": [
+        "agentes",
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-30-evening-muon-adamw-weight-decay",
+      "tag": "Muon",
+      "headline": "Muon perdía contra AdamW por una perilla mal puesta",
+      "take": "Un paper comparó optimizadores para entrenar modelos chicos y AdamW parecía imbatible. Ajustaron un solo parámetro de Muon y el resultado se dio vuelta en el Transformer de 300M.",
+      "context": "El estudio probó AdamW, Muon, Shampoo y K-FAC en modelos Transformer y Mamba-2 de unos 150M y 300M de parámetros. Con el protocolo original, ninguno le ganó a AdamW en el mismo tiempo de entrenamiento. Después reescalaron el weight decay de Muon, que achicaba sus matrices entre 7 y 200 veces más rápido por paso que el de AdamW. Con ese cambio, Muon pasó a ganar en el Transformer de 300M con tres semillas, mientras que en Mamba-2 quedaron casi empatados con una sola semilla por modelo.",
+      "editorial": "Buen recordatorio para cuando veas un benchmark que declara ganador a un optimizador: fijate cómo lo tunearon. Ojo igual, son modelos chicos y el ajuste se probó después de ver los resultados.",
+      "source": "https://arxiv.org/abs/2612.45397",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-30T05:00:00Z",
+      "kind": [
+        "research",
+        "modelos"
+      ]
+    }
+  ]
+}
