@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-31",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 730,
+  "status": "published",
+  "cards": [
+    {
+      "id": "2026-12-31-evening-river-1-base",
+      "tag": "River AI",
+      "headline": "Cuatro personas, 60 días y un modelo abierto de 2,66 billones de parámetros",
+      "take": "River AI liberó los pesos de River-1-Base, con contexto nativo de 1 millón de tokens. Dice que les gana a modelos entrenados con entre 2 y 10 veces más cómputo.",
+      "context": "El modelo activa 52.800 millones de parámetros por token y se entrenó con 15,42 billones de tokens en GPUs Nvidia GB300. Los pesos se bajan de Hugging Face. La comparación de eficiencia sale de un set de evaluación privado de la propia empresa, que mide qué tan bien predice texto y código reciente. River quiere hacer en Estados Unidos los mejores modelos abiertos del mundo.",
+      "editorial": "Si los números aguantan pruebas independientes, es un golpazo a la idea de que para jugar en esta liga necesitás un ejército. Ojo igual: es un modelo base, así que no esperes un chatbot listo para usar.",
+      "source": "https://river.ai/river-1-base",
+      "sourceLabel": "river.ai",
+      "published_at": "2026-12-31T18:35:42Z",
+      "kind": [
+        "open-source",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2026-12-31-evening-plaud-recordings-breach",
+      "tag": "Plaud",
+      "headline": "Entraron a la nube de Plaud y accedieron a grabaciones de usuarios",
+      "take": "También accedieron a transcripciones y resúmenes hechos con AI de una parte de los clientes. Si usás Plaud, revisá el mail: la empresa avisa por ahí si te tocó.",
+      "context": "Plaud detectó la actividad sospechosa el 15 de diciembre en una parte de su almacenamiento en AWS, y el 31 determinó que había archivos de clientes afectados. Dice que cortó el acceso, avisó a las autoridades y contrató a expertos independientes. También asegura que los dispositivos siguen seguros y que no tiene evidencia de que se hayan usado mal los datos.",
+      "editorial": "Una contraseña la cambiás; una reunión grabada, no. Antes de darle a grabar, pensá si te bancarías que ese audio termine en manos de otro.",
+      "source": "https://security.plaud.ai/notice",
+      "sourceLabel": "security.plaud.ai",
+      "published_at": "2026-12-31T23:32:05Z",
+      "kind": [
+        "producto",
+        "negocio"
+      ]
+    },
+    {
+      "id": "2026-12-31-evening-opus-5-6-research-refusals",
+      "tag": "Anthropic",
+      "headline": "Opus 5.6 rechazó 50 de 200 preguntas científicas sensibles; Opus 5.5, solo 11",
+      "take": "El dato es de un preprint citado en un hilo de Hacker News, donde varios devs discuten las últimas decisiones de Anthropic. Son más de cuatro veces más rechazos entre una versión y la siguiente.",
+      "context": "Según el hilo, Anthropic amplió las protecciones con Opus 5.6 y eso termina bloqueando trabajo legítimo. El autor suma otra queja: los usuarios externos no pueden usar el Opus más nuevo para investigar preentrenamiento de LLMs, mientras que los modelos internos de Anthropic no tienen ese límite.",
+      "editorial": "Frenar usos peligrosos tiene sentido, pero un modelo que le dice que no a uno de cada cuatro pedidos de este tipo se vuelve difícil de usar en un laboratorio. Ahí la competencia tiene una puerta abierta.",
+      "source": "https://news.ycombinator.com/item?id=51140488",
+      "sourceLabel": "news.ycombinator.com",
+      "published_at": "2026-12-31T23:58:38Z",
+      "kind": [
+        "modelos",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-evening-agents-materials-simulations",
+      "tag": "Agentes",
+      "headline": "Los agentes ya simulan materiales con buena puntería, pero gastan de más",
+      "take": "Un benchmark nuevo mide qué tan bien calculan propiedades de materiales desde la física básica. En precisión andan muy bien; en eficiencia todavía les falta.",
+      "context": "El paper evalúa a los agentes calculando estructuras electrónicas de bandas y frecuencias de fonones. Los autores también les dan skills específicas y recetas ejecutables para elegir parámetros y coordinar pasos, sin más entrenamiento por refuerzo. La meta final es lanzar campañas autónomas de descubrimiento de materiales.",
+      "editorial": "Lo más interesante es el camino: darles buenas recetas en vez de reentrenarlos. Eso lo puede copiar cualquier laboratorio que ya tenga sus procesos bien escritos.",
+      "source": "https://arxiv.org/abs/2612.47202",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-31T05:00:00Z",
+      "kind": [
+        "agentes",
+        "research"
+      ]
+    },
+    {
+      "id": "2026-12-31-evening-crashboxnet-open-dataset",
+      "tag": "CrashBoxNet",
+      "headline": "Una AI que predice cómo se aplasta un tubo y se entrena en una GPU hogareña",
+      "take": "CrashBoxNet aprende a anticipar cómo se pliega el aluminio en un choque y se entrena en menos de dos horas. Viene con las simulaciones y los datos abiertos.",
+      "context": "El dataset, CrashBoxSim, trae 193 diseños de tubos de aluminio de pared fina con distintos espesores y velocidades de impacto. Las simulaciones corren en OpenRadioss, que es open source, y tardan minutos por caso. Los autores avisan que acertar el estado final no garantiza que toda la trayectoria sea físicamente coherente.",
+      "editorial": "Los datos abiertos de este tipo escasean, así que el dataset puede terminar valiendo más que el modelo. Y está buenísimo que te marquen dónde puede fallar en vez de venderte magia.",
+      "source": "https://arxiv.org/abs/2612.47239",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2026-12-31T05:00:00Z",
+      "kind": [
+        "open-source",
+        "research"
+      ]
+    }
+  ]
+}
