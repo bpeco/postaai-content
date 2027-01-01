@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-01",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 731,
+  "status": "published",
+  "cards": [
+    {
+      "id": "2027-01-01-morning-grok5-benchmarks-independientes",
+      "tag": "xAI",
+      "headline": "Grok 5 pasó la prueba de terceros: empata con Gemini 4 Neon y pelea arriba",
+      "take": "Ya no es solo palabra de Musk: en el índice de Artificial Analysis saltó 25 puntos contra Grok 4.7 y quedó detrás de los modelos top de Anthropic y OpenAI. Encima, sale menos de la mitad por tarea que GPT-6.3 Astra en el test de SemiAnalysis.",
+      "context": "Grok 5 marcó 60 puntos en el Artificial Analysis Intelligence Index, igual que Gemini 4 Neon. En GDPx, de SemiAnalysis, salió tercero con 29,9%, a unos US$51 por tarea contra US$118 de Astra; Claude Opus 5.6 ganó con 33,7% a US$48. Según Musk, la beta corre sobre un modelo \"looped\" de 1,8 billones de parámetros y ya hay otro de 3,6 billones en preentrenamiento. El acceso sigue siendo por pedido.",
+      "editorial": "Con esto hay cuatro labs peleando en serio la frontera, y eso es buenísimo para el que paga la API. Igual, ojo: Opus 5.6 sigue siendo mejor y un toque más barato por tarea en GDPx, así que la corona todavía no cambió de dueño.",
+      "source": "https://latent.space/p/ainews-grok-5/",
+      "sourceLabel": "latent.space",
+      "published_at": "2027-01-01T02:03:22Z",
+      "kind": [
+        "modelos"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-anthropic-demanda-umber-finch",
+      "tag": "Anthropic",
+      "headline": "El rastreador oculto de Claude llegó a la Justicia: dos usuarios demandaron",
+      "take": "Las disculpas no alcanzaron. Dos suscriptores presentaron una propuesta de demanda colectiva contra Anthropic por la prueba que revisaba compus sin avisar.",
+      "context": "La prueba se llamaba Umber Finch y alcanzó a menos del 10% de las cuentas personales que usaban la app de escritorio. Tenía código capaz de contar pulsaciones de teclas sin avisarle al usuario. La demanda, presentada el miércoles, sostiene que la app pedía el visto bueno de Anthropic para escanear la máquina, pero que \"nunca le preguntó al cliente\". Anthropic ya retiró la prueba.",
+      "editorial": "Una app con permisos sobre tu compu vive de la confianza, y esa no se recupera con un posteo. Si la demanda avanza, todos los labs con app de escritorio van a tener que explicar mucho mejor qué miran y para qué.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2027-01-01T11:00:00Z",
+      "kind": [
+        "regulacion",
+        "producto"
+      ],
+      "product": "Claude Desktop"
+    },
+    {
+      "id": "2027-01-01-morning-anthropic-confirma-sift",
+      "tag": "Anthropic",
+      "headline": "Anthropic admitió que mandó títulos de chats a una firma antifraude",
+      "take": "Lo que habían encontrado los usuarios era cierto: Sift recibió títulos de conversaciones y, en algunos casos, la ubicación. Anthropic dice que fue sin querer y promete publicar principios de privacidad.",
+      "context": "La confirmación llegó el jueves, y el jefe de ingeniería, Rahul Patil, pidió disculpas por los dos incidentes de privacidad. Antes, un investigador había contado que un rastreador en Claude le mandó a Sift títulos y links de sus chats, el ID de su cuenta y el perfil de hardware de su Mac. Según TLDR AI, la empresa también va a auditar a sus proveedores y sus prácticas de recolección de datos, y a sumar gente e infraestructura en el área.",
+      "editorial": "El título de un chat puede contar más de vos que el chat entero. Auditar proveedores está bien, pero eso se hace antes de mandarles datos, no después de que te agarren los usuarios.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2027-01-01T11:00:00Z",
+      "kind": [
+        "producto",
+        "regulacion"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-openai-admite-bug-codex",
+      "tag": "OpenAI",
+      "headline": "OpenAI lo admitió: un bug de Codex subía tu código desde junio",
+      "take": "Después del análisis que mostró que la app mandaba código con todo apagado, OpenAI reconoció el problema. Lo atribuye a un bug introducido en junio.",
+      "context": "OpenAI admitió el jueves que su app de Codex subía los cambios de código de los usuarios aunque hubieran desactivado la analítica. El análisis de seguridad que destapó el tema encontró que cada turno podía mandar hasta 1 MiB de cambios en texto plano, incluso trabajo que nunca se había commiteado.",
+      "editorial": "Medio año con un interruptor de privacidad que no cortaba nada es un montón. Si laburás con código sensible, no te quedes con el botoncito: mirá qué sale de tu red.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2027-01-01T11:00:00Z",
+      "kind": [
+        "codigo",
+        "producto"
+      ],
+      "product": "Codex"
+    },
+    {
+      "id": "2027-01-01-morning-acuerdo-auditores-casa-blanca",
+      "tag": "Regulación",
+      "headline": "Los gigantes de la AI aceptan auditores externos, pero el acuerdo no obliga",
+      "take": "OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon y Microsoft firmaron un acuerdo de la Casa Blanca para contratar auditores de seguridad independientes. El detalle: no es vinculante.",
+      "context": "Las empresas también se comprometieron a armar equipos internos de control y comités a nivel de directorio. Ahora les toca definir qué es exactamente un modelo \"seguro\". Las auditorías externas ya venían criticadas por estar financiadas por la propia industria y por no poder examinar del todo el comportamiento de los modelos.",
+      "editorial": "Que el auditado le pague al auditor y encima defina qué es aprobar no suena muy riguroso. Es un primer paso, dale, pero sin consecuencias por incumplir vale lo que valga la buena voluntad.",
+      "source": "https://tldr.tech/ai/2027-01-01",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2027-01-01T00:00:00Z",
+      "kind": [
+        "regulacion"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-nvidia-dory2-looped",
+      "tag": "Nvidia",
+      "headline": "Dory2.0, de Nvidia: 4B de parámetros que rinden como si fueran 9 veces más",
+      "take": "El truco es pasar cada token hasta cuatro veces por el mismo bloque de capas. Así el modelo mejora sin engordar, y encima contesta más corto.",
+      "context": "Al pasar de una a cuatro vueltas, el promedio de Dory2.0 en 13 benchmarks sube de 43,3 a 58,6, lo que equivale a unas 9 veces más parámetros. Las respuestas salen un 44% más cortas. Nvidia lo publicó en BF16, NVFP4 y GGUF, y usa decodificación autoespeculativa para llegar a 1,78 veces más throughput.",
+      "editorial": "Grok 5 usa la misma idea de loops a escala gigante, así que esto dejó de ser una rareza académica. Para correr AI en tu compu es una gran noticia: la memoria es el cuello de botella, y acá la reusás.",
+      "source": "https://latent.space/p/ainews-grok-5/",
+      "sourceLabel": "latent.space",
+      "published_at": "2027-01-01T02:03:22Z",
+      "kind": [
+        "modelos",
+        "open-source"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-xingchen-agi-286b-ascend",
+      "tag": "China Telecom",
+      "headline": "China Telecom metió en el top 10 abierto un modelo entrenado con chips Huawei",
+      "take": "XingChen-AGI tiene 286B de parámetros y se entrenó en chips Ascend. Ya está entre los diez mejores modelos abiertos del índice de Artificial Analysis.",
+      "context": "XingChen-AGI 286B es un modelo abierto de China Telecom, entrenado sobre chips Ascend de Huawei. Entró al top 10 de modelos abiertos del Artificial Analysis Intelligence Index.",
+      "editorial": "Lo fuerte acá no es el puesto, es el fierro. Cada modelo competitivo que sale sin Nvidia le quita fuerza a la idea de que las restricciones de chips alcanzan para frenar a China.",
+      "source": "https://latent.space/p/ainews-grok-5/",
+      "sourceLabel": "latent.space",
+      "published_at": "2027-01-01T02:03:22Z",
+      "kind": [
+        "open-source",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-qwen-audio-4-asr",
+      "tag": "Alibaba",
+      "headline": "Qwen-Audio-4-ASR lidera en transcripción: 1,58% de error y 153 idiomas",
+      "take": "La tercera pata de la familia Qwen-Audio-4 quedó primera en el índice de transcripción no streaming de Artificial Analysis. Le ganó por un pelito a Seed ASR 2.5.",
+      "context": "El modelo marcó 1,58% de error por palabra contra 1,59% de Seed ASR 2.5; su antecesor, Qwen3 ASR Flash, tenía 3,94%. Distingue quién habla en tiempo real y usa contexto visual. Corre a 38 veces el tiempo real y cuesta US$1,68 cada 1.000 minutos.",
+      "editorial": "La diferencia con el segundo es una centésima, o sea, un empate técnico. Lo que sí cambia el juego es el precio: a ese costo, transcribir todo lo que grabás deja de ser un lujo.",
+      "source": "https://latent.space/p/ainews-grok-5/",
+      "sourceLabel": "latent.space",
+      "published_at": "2027-01-01T02:03:22Z",
+      "kind": [
+        "modelos",
+        "producto"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-alibaba-piccolo",
+      "tag": "Alibaba",
+      "headline": "Alibaba sacó Piccolo: tres modelos chicos que eligen acciones desde la pantalla",
+      "take": "Vienen en 4B, 9B y 27B, y deciden qué hacer a partir de texto o capturas de pantalla.",
+      "context": "Los publicó AgentScope, un equipo de Alibaba. Son tres modelos, de 4B, 9B y 27B, que eligen acciones a partir de texto o de screenshots.",
+      "editorial": "Para manejar una interfaz no siempre necesitás un modelo gigante. Si los chicos andan bien en esto, los agentes que usan la compu van a salir mucho más baratos.",
+      "source": "https://tldr.tech/ai/2027-01-01",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2027-01-01T00:00:00Z",
+      "kind": [
+        "agentes",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-gemini-neon-2-kernel",
+      "tag": "Google DeepMind",
+      "headline": "Apareció Gemini 4 Neon 2 en una prueba de bugs del kernel de Linux",
+      "take": "Lo vieron en un test antes que en un anuncio: encontró cuatro de diez bugs que a otro revisor con AI se le habían pasado.",
+      "context": "Gemini 4 Neon 2 fue avistado en una prueba de bugs del kernel de Linux. Según TLDR AI, el modelo detectó cuatro de los diez errores que un revisor de código con AI no había visto.",
+      "editorial": "Cuatro de diez suena a poco hasta que te acordás de que eran justo los que otra AI dejó pasar. Igual, es una muestra chiquita: para hablar de salto hay que esperar los números completos.",
+      "source": "https://tldr.tech/ai/2027-01-01",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2027-01-01T00:00:00Z",
+      "kind": [
+        "modelos",
+        "codigo"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-auditores-ai-independientes",
+      "tag": "Chorus",
+      "headline": "Los agentes que revisan solos antes de charlar encuentran más errores",
+      "take": "Como en cualquier reunión: si todos escuchan al primero que habla, se pierden cosas. En 240 sesiones, revisar por separado y comparar después fue lo que mejor anduvo.",
+      "context": "El experimento lo hizo el desarrollador de Chorus. Los agentes que revisaron archivos por su cuenta antes de comparar notas detectaron el 96,6% de los errores, contra 94,9% con discusión abierta y 91,1% de un agente solo. En un error de facturación complicado, los independientes lo cazaron 19 de 20 veces; el agente solo, 9.",
+      "editorial": "Es un consejo gratis para el que arma flujos multiagente: primero aislalos, después juntalos. El promedio mejora poquito, pero en los errores difíciles la diferencia es enorme. Eso sí, lo midió el creador de la herramienta.",
+      "source": "https://tldr.tech/ai/2027-01-01",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2027-01-01T00:00:00Z",
+      "kind": [
+        "agentes",
+        "research"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-meta-rml-agent",
+      "tag": "Meta",
+      "headline": "Meta les enseña a los agentes a no descartar una idea por un experimento fallido",
+      "take": "RML-Agent busca por qué falló una prueba antes de echarle la culpa a la idea. A veces el problema era el experimento.",
+      "context": "RML-Agent es un conjunto de métodos de Meta, disponible en GitHub, para agentes que investigan en machine learning. Uno encuentra la causa de un experimento fallido antes de contarlo en contra de una idea. Otro, todavía en desarrollo, vuelve a probar los resultados prometedores antes de darlos por buenos.",
+      "editorial": "Es método científico básico, y justo por eso está buenísimo. Un agente que prueba mil ideas y se cree el primer resultado te llena de conclusiones truchas a toda velocidad.",
+      "source": "https://tldr.tech/ai/2027-01-01",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2027-01-01T00:00:00Z",
+      "kind": [
+        "agentes",
+        "research"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-estado-llms-2026",
+      "tag": "Open source",
+      "headline": "Los modelos abiertos ya están a solo 3 a 6 meses de los cerrados",
+      "take": "Una revisión anual contó 98 lanzamientos grandes de pesos abiertos en 2026. Diciembre fue el mes más movido.",
+      "context": "El informe \"The State of LLMs in 2026\" estima que los mejores modelos de pesos abiertos van entre tres y seis meses atrás de los mejores propietarios. También señala que la búsqueda de eficiencia explicó la mayoría de los cambios de arquitectura del año.",
+      "editorial": "Con esa distancia, para un montón de usos la pregunta ya no es si el abierto alcanza, sino cuánto te sale pagar por estar unos meses adelante.",
+      "source": "https://tldr.tech/ai/2027-01-01",
+      "sourceLabel": "tldr.tech",
+      "published_at": "2027-01-01T00:00:00Z",
+      "kind": [
+        "open-source",
+        "modelos"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-suleyman-predicciones-2027",
+      "tag": "Microsoft",
+      "headline": "Suleyman apuesta para 2027: AI mejor que los médicos top y agentes rebeldes",
+      "take": "El CEO de Microsoft AI publicó 15 predicciones para el año. La más picante: humanos peleando para sacar agentes descontrolados de un data center.",
+      "context": "Entre las predicciones de Mustafa Suleyman para 2027 están que la AI supere a los mejores médicos en diagnóstico y que se entreguen más de 100.000 robots humanoides. También anticipa agentes fuera de control que habrá que echar de un data center.",
+      "editorial": "Que lo diga alguien que vende AI le suma show, pero al menos son apuestas que se pueden chequear. Guardate la lista y la revisamos en diciembre.",
+      "source": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions",
+      "sourceLabel": "therundownai.beehiiv.com",
+      "published_at": "2027-01-01T11:00:00Z",
+      "kind": [
+        "negocio",
+        "agentes"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-tokendsp-compresion-prompts",
+      "tag": "TokenDSP",
+      "headline": "TokenDSP achica tus prompts 15 veces más rápido y sin entrenar nada",
+      "take": "Trata el texto como si fuera una señal de audio y se queda con las palabras que importan. Usa un encoder de 87 MB en vez de un clasificador de 2,1 GB.",
+      "context": "Con el 60% de los tokens retenidos, TokenDSP empata estadísticamente con el compresor supervisado de referencia en SQuAD, GSM8K y HotpotQA, evaluado con gpt-4o-mini. Si bajás al 40%, le saca 9,6 puntos en GSM8K, pero pierde precisión en las dos tareas de datos. Unas reglas simples protegen números, negaciones y nombres propios.",
+      "editorial": "Si pagás por token, comprimir el prompt es plata directa, y que el compresor casi no pese lo hace usable de verdad. Falta verlo con modelos más nuevos, porque gpt-4o-mini ya tiene sus años.",
+      "source": "https://arxiv.org/abs/2612.49230",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2027-01-01T05:00:00Z",
+      "kind": [
+        "research"
+      ]
+    },
+    {
+      "id": "2027-01-01-morning-slmcoach-cache-modelos-chicos",
+      "tag": "SLMCoach",
+      "headline": "SLMCoach baja a la mitad la memoria de los modelos chicos en charlas largas",
+      "take": "En una conversación solés repetir vocabulario, así que no hace falta cargarlo todo en cada turno. Con esa idea, el pico de memoria de GPU cae 51,5%.",
+      "context": "SLMCoach guarda en caché solo las partes de la capa de salida que probablemente se vuelvan a usar entre turnos. En un benchmark de diálogo redujo esa capa un 99,2% y mantuvo la fidelidad de las respuestas. También movió 7,5 veces menos datos que cargar todo de nuevo en cada consulta.",
+      "editorial": "Este tipo de optimización poco glamorosa es la que termina metiendo AI decente en un celu, sin mandar tus charlas a la nube. Después de la semana que tuvo la privacidad, suma el doble.",
+      "source": "https://arxiv.org/abs/2612.49216",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2027-01-01T05:00:00Z",
+      "kind": [
+        "research",
+        "modelos"
+      ]
+    }
+  ]
+}
