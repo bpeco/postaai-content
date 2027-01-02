@@ -1,49 +1,33 @@
 {
-  "date": "2027-01-01",
-  "edition": "Edición de la tarde · 18:00",
-  "number": 732,
+  "date": "2027-01-02",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 733,
   "status": "published",
   "cards": [
     {
-      "id": "2027-01-01-evening-code-vad-18kib",
-      "tag": "code-vad",
-      "headline": "Detectar voz sin redes neuronales: 18 KiB de C le pelean a Silero",
-      "take": "code-vad te dice cuándo alguien está hablando con 1.532 líneas de C y cero redes neuronales. Ocupa menos del 1% de lo que pesa Silero v5 y, según sus autores, compite en precisión.",
-      "context": "La librería pesa 17,9 KiB, procesa audio de 16 kHz en streaming y corre 801 veces más rápido que el tiempo real en un solo núcleo. Todo lo que aprendió entra en 857 parámetros, y el código se puede inspeccionar entero. Ojo: los resultados salen del set de desarrollo, contra rivales sin ajustar, y todavía falta la prueba con datos reservados.",
-      "editorial": "Está buenísimo que alguien se pregunte si hacía falta una red neuronal para esto. Si los números aguantan la prueba final, es un golazo para dispositivos chiquitos y para cualquiera que tenga que explicar por qué el sistema decidió lo que decidió.",
-      "source": "https://arxiv.org/abs/2612.49265",
-      "sourceLabel": "arxiv.org",
-      "published_at": "2027-01-01T20:54:03Z",
+      "id": "2027-01-02-morning-optiplex-27b-local",
+      "tag": "Open source",
+      "headline": "Una Dell usada de 55 euros corre un modelo de 27B a 15 tokens por segundo",
+      "take": "Un blogger agarró una compu de oficina vieja, le metió dos placas Nvidia de 25 euros cada una y la convirtió en servidor de AI. Reciclaje del bueno.",
+      "context": "George Georgovassilis compró en noviembre una Dell Optiplex 9010 usada, con un Intel Pentium G870 y memoria DDR3 que llevó a 16 GB. Le sumó dos Nvidia P106-100 de 6 GB de VRAM cada una, una fuente Corsair, un SSD de 1 TB y Ubuntu Server 24.04. En el blog cuenta el armado paso a paso, con mañas incluidas: las placas llegaron sin soporte y quedan medio flojas en el gabinete.",
+      "editorial": "No le va a ganar a un modelo de punta en la nube, pero 15 tokens por segundo alcanzan para un montón de usos personales. Ojo con la cuenta final: la fuente y el SSD también salen plata. Igual, posta que da ganas de revisar qué hay juntando polvo en el placard.",
+      "source": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "sourceLabel": "blog.georgovassilis.com",
+      "published_at": "2027-01-02T15:19:13Z",
       "kind": [
-        "research",
-        "codigo"
+        "open-source"
       ]
     },
     {
-      "id": "2027-01-01-evening-zizkadb-agent-compliance",
-      "tag": "ZizkaDB",
-      "headline": "Borrar un dato no siempre lo borra: a prueba, una base para auditar agentes",
-      "take": "ZizkaDB guarda registros verificables de lo que hacen los agentes, pensando en las normas europeas. La pusieron a prueba con 11 experimentos y el paper también cuenta lo que falló.",
-      "context": "El estudio la mide contra obligaciones del EU AI Act, DORA y GDPR. De 17 tipos de manipulación, el verificador offline detectó 15 cuando el auditor tenía una exportación propia; el chequeo del servidor solo, 7. Al borrar a una persona, sus datos salieron de filas, índices y logs, pero siguieron en los archivos de la base hasta una limpieza completa, y también en backups anteriores. Las pruebas encontraron cinco defectos, que se corrigieron antes de publicar.",
-      "editorial": "Lo mejor del paper es que muestra los agujeros en vez de esconderlos. Si tenés agentes laburando en un sector regulado, la lección sirve uses o no esta base: un log que nadie puede verificar por afuera vale poco.",
-      "source": "https://arxiv.org/abs/2612.49247",
-      "sourceLabel": "arxiv.org",
-      "published_at": "2027-01-01T05:00:00Z",
-      "kind": [
-        "agentes",
-        "regulacion"
-      ]
-    },
-    {
-      "id": "2027-01-01-evening-hn-ai-lock-in",
-      "tag": "Código",
-      "headline": "¿Cómo hacés para no quedar atado a una sola AI? Los devs comparten sus trucos",
-      "take": "Un hilo de Hacker News juntó 201 comentarios con una pregunta muy de esta época: qué usar para no depender de un solo proveedor de agentes de código.",
-      "context": "Quien abrió el hilo plantea que los agentes ya son infraestructura crítica y que apoyarse en un único proveedor es receta para el desastre. Uno de los usuarios contó su armado: una configuración única en NixOS que se reparte entre varios harnesses, agentes aislados en tres máquinas y un servidor de código propio con Forgejo. Así puede cambiar de proveedor o usar varios en paralelo.",
-      "editorial": "No hace falta montarte un datacenter en casa, pero tener tus instrucciones y skills en un formato que puedas mudar es lo mínimo. El mejor momento para armar el plan B es antes de necesitarlo.",
-      "source": "https://news.ycombinator.com/item?id=51147014",
-      "sourceLabel": "news.ycombinator.com",
-      "published_at": "2027-01-01T14:12:19Z",
+      "id": "2027-01-02-morning-blood-lenguaje-critica",
+      "tag": "Blood",
+      "headline": "Un dev salió con los tapones de punta contra Blood: \"basura de marketing\"",
+      "take": "Según un gist que se movió fuerte en Hacker News, los benchmarks de este lenguaje no se sostienen. La crítica va también contra la moda de inventar lenguajes con agentes.",
+      "context": "El autor, fschutt, publicó un texto que cuestiona el lenguaje Blood y la forma en que se midió su rendimiento. Dice que varias empresas centradas en AI están agarrando la costumbre de crear \"neolangs\": lenguajes hechos con agentes que, supuestamente, son más rápidos, más amigables para los agentes y verificables sin revisar el código.",
+      "editorial": "Es la mirada de un crítico, no un veredicto. Pero el reclamo de fondo es sano: si me vendés un lenguaje que no necesita code review, mostrame benchmarks que cualquiera pueda reproducir.",
+      "source": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "sourceLabel": "gist.github.com",
+      "published_at": "2027-01-02T05:49:21Z",
       "kind": [
         "codigo",
         "agentes"

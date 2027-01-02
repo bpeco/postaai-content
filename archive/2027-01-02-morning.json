@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-02",
+  "edition": "Edición de la mañana · 09:00",
+  "number": 733,
+  "status": "published",
+  "cards": [
+    {
+      "id": "2027-01-02-morning-optiplex-27b-local",
+      "tag": "Open source",
+      "headline": "Una Dell usada de 55 euros corre un modelo de 27B a 15 tokens por segundo",
+      "take": "Un blogger agarró una compu de oficina vieja, le metió dos placas Nvidia de 25 euros cada una y la convirtió en servidor de AI. Reciclaje del bueno.",
+      "context": "George Georgovassilis compró en noviembre una Dell Optiplex 9010 usada, con un Intel Pentium G870 y memoria DDR3 que llevó a 16 GB. Le sumó dos Nvidia P106-100 de 6 GB de VRAM cada una, una fuente Corsair, un SSD de 1 TB y Ubuntu Server 24.04. En el blog cuenta el armado paso a paso, con mañas incluidas: las placas llegaron sin soporte y quedan medio flojas en el gabinete.",
+      "editorial": "No le va a ganar a un modelo de punta en la nube, pero 15 tokens por segundo alcanzan para un montón de usos personales. Ojo con la cuenta final: la fuente y el SSD también salen plata. Igual, posta que da ganas de revisar qué hay juntando polvo en el placard.",
+      "source": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "sourceLabel": "blog.georgovassilis.com",
+      "published_at": "2027-01-02T15:19:13Z",
+      "kind": [
+        "open-source"
+      ]
+    },
+    {
+      "id": "2027-01-02-morning-blood-lenguaje-critica",
+      "tag": "Blood",
+      "headline": "Un dev salió con los tapones de punta contra Blood: \"basura de marketing\"",
+      "take": "Según un gist que se movió fuerte en Hacker News, los benchmarks de este lenguaje no se sostienen. La crítica va también contra la moda de inventar lenguajes con agentes.",
+      "context": "El autor, fschutt, publicó un texto que cuestiona el lenguaje Blood y la forma en que se midió su rendimiento. Dice que varias empresas centradas en AI están agarrando la costumbre de crear \"neolangs\": lenguajes hechos con agentes que, supuestamente, son más rápidos, más amigables para los agentes y verificables sin revisar el código.",
+      "editorial": "Es la mirada de un crítico, no un veredicto. Pero el reclamo de fondo es sano: si me vendés un lenguaje que no necesita code review, mostrame benchmarks que cualquiera pueda reproducir.",
+      "source": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "sourceLabel": "gist.github.com",
+      "published_at": "2027-01-02T05:49:21Z",
+      "kind": [
+        "codigo",
+        "agentes"
+      ]
+    }
+  ]
+}
