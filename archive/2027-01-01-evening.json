@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-01",
+  "edition": "Edición de la tarde · 18:00",
+  "number": 732,
+  "status": "published",
+  "cards": [
+    {
+      "id": "2027-01-01-evening-code-vad-18kib",
+      "tag": "code-vad",
+      "headline": "Detectar voz sin redes neuronales: 18 KiB de C le pelean a Silero",
+      "take": "code-vad te dice cuándo alguien está hablando con 1.532 líneas de C y cero redes neuronales. Ocupa menos del 1% de lo que pesa Silero v5 y, según sus autores, compite en precisión.",
+      "context": "La librería pesa 17,9 KiB, procesa audio de 16 kHz en streaming y corre 801 veces más rápido que el tiempo real en un solo núcleo. Todo lo que aprendió entra en 857 parámetros, y el código se puede inspeccionar entero. Ojo: los resultados salen del set de desarrollo, contra rivales sin ajustar, y todavía falta la prueba con datos reservados.",
+      "editorial": "Está buenísimo que alguien se pregunte si hacía falta una red neuronal para esto. Si los números aguantan la prueba final, es un golazo para dispositivos chiquitos y para cualquiera que tenga que explicar por qué el sistema decidió lo que decidió.",
+      "source": "https://arxiv.org/abs/2612.49265",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2027-01-01T20:54:03Z",
+      "kind": [
+        "research",
+        "codigo"
+      ]
+    },
+    {
+      "id": "2027-01-01-evening-zizkadb-agent-compliance",
+      "tag": "ZizkaDB",
+      "headline": "Borrar un dato no siempre lo borra: a prueba, una base para auditar agentes",
+      "take": "ZizkaDB guarda registros verificables de lo que hacen los agentes, pensando en las normas europeas. La pusieron a prueba con 11 experimentos y el paper también cuenta lo que falló.",
+      "context": "El estudio la mide contra obligaciones del EU AI Act, DORA y GDPR. De 17 tipos de manipulación, el verificador offline detectó 15 cuando el auditor tenía una exportación propia; el chequeo del servidor solo, 7. Al borrar a una persona, sus datos salieron de filas, índices y logs, pero siguieron en los archivos de la base hasta una limpieza completa, y también en backups anteriores. Las pruebas encontraron cinco defectos, que se corrigieron antes de publicar.",
+      "editorial": "Lo mejor del paper es que muestra los agujeros en vez de esconderlos. Si tenés agentes laburando en un sector regulado, la lección sirve uses o no esta base: un log que nadie puede verificar por afuera vale poco.",
+      "source": "https://arxiv.org/abs/2612.49247",
+      "sourceLabel": "arxiv.org",
+      "published_at": "2027-01-01T05:00:00Z",
+      "kind": [
+        "agentes",
+        "regulacion"
+      ]
+    },
+    {
+      "id": "2027-01-01-evening-hn-ai-lock-in",
+      "tag": "Código",
+      "headline": "¿Cómo hacés para no quedar atado a una sola AI? Los devs comparten sus trucos",
+      "take": "Un hilo de Hacker News juntó 201 comentarios con una pregunta muy de esta época: qué usar para no depender de un solo proveedor de agentes de código.",
+      "context": "Quien abrió el hilo plantea que los agentes ya son infraestructura crítica y que apoyarse en un único proveedor es receta para el desastre. Uno de los usuarios contó su armado: una configuración única en NixOS que se reparte entre varios harnesses, agentes aislados en tres máquinas y un servidor de código propio con Forgejo. Así puede cambiar de proveedor o usar varios en paralelo.",
+      "editorial": "No hace falta montarte un datacenter en casa, pero tener tus instrucciones y skills en un formato que puedas mudar es lo mínimo. El mejor momento para armar el plan B es antes de necesitarlo.",
+      "source": "https://news.ycombinator.com/item?id=51147014",
+      "sourceLabel": "news.ycombinator.com",
+      "published_at": "2027-01-01T14:12:19Z",
+      "kind": [
+        "codigo",
+        "agentes"
+      ]
+    }
+  ]
+}
